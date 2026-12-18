@@ -2,14 +2,14 @@
 title : "What I Use"
 subtitle : "The hardware, apps, editors and services I use every day, from Debian and Neovim to Zoho Mail."
 tags: [general]
-date : 2026-03-24
+date : 2026-12-12
 ---
             
 What I use at work on a day to day basis, changes from time to time but I’ll try to keep this up to date.
 
 ## Hardware
 * **Laptop**    :   Lenovo Ideapad 5 + Dell Optiplex mini. 
-* **Phone** :   Realme P3 Pro
+* **Phone** :   Poco X8 Pro Max
 * **Watch** :   Samsung Galaxy Watch 4
 
 ## Laptop Apps

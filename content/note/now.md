@@ -1,27 +1,25 @@
 ---
 title : "What I'm Doing Now"
-subtitle : "What Nihar Samantaray is focused on right now: work at Aziro, remote work and travel, and current projects."
+subtitle : "What Nihar Samantaray is focused on right now: half marathon training, work at Aziro, and the apps running on his homelab."
 tags: [note,general]
-date : 2026-10-07
+date : 2026-12-19
 ---
 
-## Presently
+## December 2026
 
-- Training for my first half marathon, one long run at a time.
-- Working remotely as a Technical Lead at [Aziro](https://www.aziro.com).
-- Building and tinkering with [NIMORY](https://home.nihars.com), my personal homelab.
-- Experimenting with AI, automation, and small side projects.
-- Building Nimo, my personal AI assistant.
-- Slowly turning my notes and projects into a personal Life OS.
-- Travelling every now and then, whenever I need a change of scenery.
-- Writing, experimenting, and breaking things on nih.ar.
-- Running, lifting, and generally trying to stay healthier than yesterday.
-- Watching [anime](/anime), listening to music, and figuring out what comes next.
+- **Running** — training for my first half marathon, with one 5K and one 10K race every month along the way.
+- **Work** — Technical Lead at [Aziro](https://www.aziro.com), working remotely on core banking.
+- **Building** — a small family of self-hosted apps on [NIMORY](https://home.nihars.com): [Arthik](https://arthik.nihars.com) for money, Kshan for home-screen widgets, Median for media and MnemoTXT for notes.
+- **Tidying** — moving years of photos into Immich on nimory and clearing out duplicates.
+- **Writing** — turning all of the above into notes here.
 
+## Always on
 
-## Past Adventures
+Lifting, travelling when I need a change of scenery, [anime](/anime), music, and breaking things on purpose.
+
+## Past adventures
 
 - Home has been many places: [Dubai](https://en.wikipedia.org/wiki/Dubai), [Windhoek](https://en.wikipedia.org/wiki/Windhoek), [Bengaluru](https://en.wikipedia.org/wiki/Bengaluru), [Mysore](https://en.wikipedia.org/wiki/Mysore) — but my roots are firmly in [Bhubaneswar, Odisha](https://en.wikipedia.org/wiki/Bhubaneswar).
-- Began coding journey with Java — the foundation of my craft.
+- Began my coding journey with Java — the foundation of my craft.
 
-*A snapshot inspired by the [nownownow movement](https://nownownow.com/), capturing the pulse of the present.*
+*A [now page](https://nownownow.com/about): what I'd tell a friend I hadn't seen in a year. If this date is old, I'm probably busy doing the things above.*

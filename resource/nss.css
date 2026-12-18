@@ -378,21 +378,16 @@ body:has(#project) header > h1 > a::before {
   pointer-events: none;
   animation: ripple 3.6s 1.4s ease-out infinite;
 }
-/* "~/nih.ar" types itself */
+/* "~/nih.ar" under the portrait, steady */
 body:has(#project) header > h1 > a::after {
   content: "~/nih.ar";
   margin-top: calc(var(--L) * .3 + .5rem);
-  width: 0;
-  overflow: hidden;
   white-space: nowrap;
-  padding-right: 2px;
-  border-right: 2px solid var(--ink);
   font: 600 .95rem/1.2 var(--mono);
   color: var(--mute);
-  animation: type .9s 1.1s steps(8) forwards, blink 1s steps(1) infinite;
+  animation: fadein .8s 1s both;
 }
 body:has(#project) header > h1 > a:hover::after { color: var(--ink); }
-@keyframes type { to { width: calc(8ch + 4px); } }
 /* glowing arc spinning right around the portrait */
 body:has(#project) header > h1::before {
   content: "";
@@ -457,7 +452,6 @@ body:has(#project) > section:first-of-type > p:first-of-type a {
   animation: shimmer 6s linear infinite;
 }
 @keyframes shimmer { to { background-position: -250% 0; } }
-body:has(#project) > section:first-of-type > p:first-of-type::after { content: ""; display: inline-block; width: .09em; height: .85em; margin-left: .08em; vertical-align: -.06em; background: var(--ink); border-radius: 2px; animation: blink 1.1s steps(1) infinite; }
 body:has(#project) > section:first-of-type > p:nth-of-type(2) {
   margin: 0 auto;
   max-width: 33rem;
@@ -733,7 +727,6 @@ body:has(#project) > footer { animation: fadein 1s 1.9s both; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-  body:has(#project) header > h1 > a::after { width: auto; border-right: 0; }
 }
 @media print {
   body { background: none; color: #000; }
