@@ -1,121 +1,95 @@
 ---
 title : "Nihar Samantaray – Resume"
-subtitle : "Resume of Nihar Samantaray, Finacle techno-functional lead with 8+ years in banking software. Download as PDF, Markdown or Word."
+subtitle : "Resume of Nihar Samantaray, Finacle techno-functional lead with nearly 10 years in banking software. Download as PDF, Markdown or Word."
 tags: [general]
-date : 2026-03-24
+date : 2026-12-19
 ---
 
----------------------------------------
+**Finacle Techno-Functional Lead** with nearly 10 years of experience delivering scalable banking solutions across India, Africa and the Middle East. Expertise in retail loans, system design, DevOps practices and performance optimisation. Experienced in leading teams, architecting solutions and improving system reliability in production.
 
-NIHAR SAMANTARAY
-================
+- [✉️ Email](mailto:nihar@nihars.com)
+- [🌐 nih.ar](https://nih.ar)
+- [💼 LinkedIn](https://www.linkedin.com/in/niharsamantaray/)
+- [📄 Download PDF](/resume.pdf)
 
-nihar@nihars.com | nih.ar | linkedin.com/in/niharsamantaray
+## Skills
 
-**Finacle Techno-Functional Lead** with 8+ years of experience in delivering scalable banking solutions across multiple geographies. Expertise in retail loans, system design, DevOps practices, and performance optimization. Experienced in leading teams, architecting solutions, and improving system reliability in production environments.
+- **Banking** — Retail loans, core banking, financial accounting, Finacle 10x/11x (menus, APIs, customisation, EOD/BOD).
+- **Technical** — PL/SQL, RDBMS, shell scripting, Python, API development, XSD/WSDL, Linux/Unix.
+- **DevOps** — Deployment automation, environment management, Nginx, JBoss, Kibana and Grafana monitoring, log analysis, performance tuning.
+- **Tools** — Git, SVN, Jira, PuTTY, MobaXterm, Excel VBScript automation.
 
----
+## Experience
 
-### Skills
+### Technical Lead — Aziro Technologies
 
-**Banking & Domain**
-- Retail Loans, Core Banking, Financial Accounting
-- Finacle 10x/11x (Menus, APIs, Customization, EOD/BOD)
+*Bhubaneswar, India · Aug 2024 – Present*
 
-**Technical**
-- PL/SQL, RDBMS
-- Shell Scripting, Python
-- API Development, XSD/WSDL
-- Linux / Unix Systems
-
-**DevOps & Infra**
-- Deployment automation and environment management
-- Monitoring: Kibana, Grafana
-- Nginx, JBoss
-- Log analysis & performance tuning
-
-**Tools**
-- Git, SVN, Jira
-- Putty, MobaXterm
-- Excel VBScript automation
-
----
-
-### Work Experience
-
-#### **Technical Lead - Aziro Technologies**  
-*Bhubaneswar, India | Aug 2024 - Present*
-
-- Leading development of loan modules and coordinating delivery across team members.
-- Managing a small team, handling task planning, reviews, and technical guidance.
+- Leading development of loan modules and coordinating delivery across the team.
+- Managing a small team: task planning, code reviews and technical guidance.
 - Designing solution flows from business requirements to implementation.
-- Contributing to DevOps practices, deployments, and production stability.
-- Built monitoring dashboards using **Kibana and Grafana** to improve system visibility and issue tracking.
-- Worked on improving performance, stability, and observability of applications.
+- Contributing to DevOps practices, deployments and production stability.
+- Built monitoring dashboards in Kibana and Grafana to improve system visibility and issue tracking.
+- Improved the performance, stability and observability of applications.
 
----
+### Technical Analyst — EdgeVerve (Infosys product subsidiary)
 
-#### **Technical Analyst - EdgeVerve (Infosys Product Subsidiary)**  
-*Dubai, UAE | Feb 2022 - Jul 2024*
+*Dubai, UAE · Feb 2022 – Jul 2024*
 
-- Owned end-to-end lifecycle of retail loan implementations including requirement analysis, development, and production support.
+- Owned the end-to-end lifecycle of retail loan implementations: requirement analysis, development and production support.
 - Designed and implemented solutions aligning business needs with system capabilities.
-- Developed APIs, batch jobs, procedures, and reports across multiple modules.
-- Worked on performance improvements and optimization of batch and database operations.
-- Delivered enhancements across loans, APIs, statements, and reporting systems.
+- Developed APIs, batch jobs, procedures and reports across multiple modules.
+- Improved the performance of batch and database operations.
+- Delivered enhancements across loans, APIs, statements and reporting.
 - Supported post-go-live activities and handled production issues.
 
----
+### Senior Systems Engineer — EdgeVerve
 
-#### **Senior Systems Engineer - EdgeVerve**  
-*Windhoek, Namibia | Feb 2019 - Feb 2022*
+*Windhoek, Namibia · Feb 2019 – Feb 2022*
 
-- Contributed to modernization of payment systems including migration to PAIN-based processing.
-- Developed Finacle modules, APIs, and reporting solutions.
-- Improved system throughput significantly through performance tuning and query optimization.
-- Standardized API validation and integration approaches across systems.
-- Built automation tools to streamline operations and reduce manual effort.
+- Contributed to the modernisation of payment systems, including migration to PAIN-based processing.
+- Developed Finacle modules, APIs and reporting solutions.
+- Significantly improved system throughput through performance tuning and query optimisation.
+- Standardised API validation and integration approaches across systems.
+- Built automation tools that reduced manual operational effort.
 
----
+### Systems Engineer — EdgeVerve
 
-#### **Systems Engineer - EdgeVerve**  
-*Bangalore, India | Dec 2016 - Jan 2019*
+*Bengaluru, India · Dec 2016 – Jan 2019*
 
-- Developed Finacle frontend menus and reporting interfaces.
-- Built command-line tools for operational automation (user management, patch deployment, service control).
+- Developed Finacle front-end menus and reporting interfaces.
+- Built command-line tools for operational automation: user management, patch deployment and service control.
 - Automated log tracing and debugging workflows.
-- Supported infrastructure setup, patching, and application server configuration.
+- Supported infrastructure setup, patching and application server configuration.
 
----
+### Systems Engineer — Infosys
 
-#### **Systems Engineer - Infosys**  
-*Mysore, India | Jun 2016 - Nov 2016*
+*Mysuru, India · Jun 2016 – Nov 2016*
 
-- Trained in object-oriented programming, data structures, and UX fundamentals.
-- Developed a prototype eCommerce application.
+- Trained in object-oriented programming, data structures and UX fundamentals.
+- Developed a prototype e-commerce application.
 
----
+## Strengths
 
-### Technical & Functional Expertise
-
-- Strong experience in PL/SQL programming, procedures, and query optimization.
-- Hands-on experience in Finacle customization, APIs, and batch processing.
-- Exposure to DevOps practices including deployment and monitoring.
-- Proficient in Linux systems, debugging, and troubleshooting.
-- Experience in automation scripting and internal tool development.
+- Strong PL/SQL: procedures, packages and query optimisation.
+- Hands-on Finacle customisation, APIs and batch processing.
+- DevOps exposure across deployment and monitoring.
+- Proficient in Linux systems, debugging and troubleshooting.
+- Automation scripting and internal tool development.
 - Functional understanding of loans and payment systems.
 
----
+## Education
 
-### Education & Projects
+- **B.Tech** — Computer Science and Engineering, BPUT, 2012–2016.
 
-- **B.Tech in Computer Science Engineering (2012–2016)** — BPUT
+## Projects
 
-**Projects**
-- Python-based CLI tool to consume currency feeds and visualize trends.
+- **Currency CLI** — Python command-line tool that consumes currency feeds and charts the trends.
+- **Rynz** — [static site generator on PyPI](https://pypi.org/project/rynz/) that builds this website.
+- **Nimory** — [self-hosted homelab](https://home.nihars.com) running my own finance, notes and data apps.
 
----------------------------------------
+## Download
 
-Download Resume : [resume.pdf](/resume.pdf) | [resume.md](/resume.md) | [resume.docx](/resume.docx)
-
----------------------------------------
+- [📄 PDF](/resume.pdf)
+- [📝 Markdown](/resume.md)
+- [📃 Word](/resume.docx)

@@ -241,7 +241,7 @@ p > img:not(:only-child):hover { transform: translateY(-3px); border-color: var(
   border-radius: var(--r);
   transition: border-color .2s, transform .25s var(--ease), background .2s;
 }
-:is(article, body > section:not(:first-of-type)) ul:has(> li > a:first-child):not(:has(> li > :first-child:not(a))) > li > a:first-child { color: var(--fg); font-weight: 600; text-decoration: none; }
+:is(article, body > section:not(:first-of-type)) ul:has(> li > a:first-child):not(:has(> li > :first-child:not(a))) > li > a:first-child { display: block; color: var(--fg); font-weight: 600; text-decoration: none; }
 :is(article, body > section:not(:first-of-type)) ul:has(> li > a:first-child):not(:has(> li > :first-child:not(a))) > li > a:first-child::after { content: ""; position: absolute; inset: 0; border-radius: var(--r); }
 :is(article, body > section:not(:first-of-type)) ul:has(> li > a:first-child):not(:has(> li > :first-child:not(a))) > li:hover { border-color: var(--acc); background: var(--bg3); transform: translateY(-2px); }
 
@@ -709,8 +709,9 @@ body:has(#project) > footer { animation: fadein 1s 1.9s both; }
 @media (min-width: 40rem) {
   :root { --gut: 1.5rem; }
   body { font-size: 17px; background-size: auto, 48px 48px, 48px 48px; }
-  ul:has(> li > strong:first-child) > li { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .5rem; }
-  ul:has(> li > strong:first-child) > li > strong:first-child { flex: 0 0 10.5rem; }
+  /* label column on the left, sentence flows normally beside it */
+  ul:has(> li > strong:first-child) > li { position: relative; padding-left: 11.5rem; }
+  ul:has(> li > strong:first-child) > li > strong:first-child { position: absolute; left: 1rem; top: calc(.65rem + 5px); width: 9.5rem; }
   li:has(> small:last-child) { display: flex; justify-content: space-between; gap: 1rem; }
   pre { margin-inline: 0; border: 1px solid var(--line); border-radius: var(--r); }
   table { display: table; width: 100%; }

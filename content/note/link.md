@@ -1,47 +1,48 @@
 ---
 title : "Links"
-subtitle : "Everything on nih.ar in one place, plus my profiles on GitLab, GitHub, Codeberg, Fosstodon and more."
+subtitle : "Everything on nih.ar in one place: my apps and homelab, pages on this site, and my profiles on GitLab, GitHub, Codeberg, Mastodon and more."
 tags: [note,general]
-date : 2026-03-24
+date : 2026-12-19
 ---
 
-<p>Welcome to my wikipage! Here you'll find a collection of my notes, pages, links, and other resources.</p>
-<h2>🔗 Social & Code Links</h2>
-<section>
-  <ul>
-    <li><a href="mailto:hi@nihars.com">📧 Mail</a></li>
-    <li><a href="https://github.com/niharokz">💻 GitHub</a></li>
-    <li><a href="https://gitlab.com/niharokz">🦊 GitLab</a></li>
-    <li><a href="https://codeberg.org/niharokz">🧱 Codeberg</a></li>
-    <li><a href="https://twitter.com/niharokz">🐦 Twitter (X)</a></li>
-    <li><a href="https://fosstodon.org/@nihar">🌐 Mastodon</a></li>
-    <li><a href="https://instagram.com/nihsama">📸 Instagram</a></li>
-    <li><a href="https://t.me/niharokz">📱 Telegram</a></li>
-    <li><a href="https://www.linkedin.com/in/niharsamantaray/">💼 LinkedIn</a></li>
-    <li><a href="https://discord.com/users/rynktank">🎮 Discord</a></li>
-  </ul>
-</section>
-<hr />
-<h2>📄 Personal</h2>
-<section>
-  <ul>
-    <li><a href="/nihar">🧑 About Me</a></li>
-    <li><a href="/resume">📄 Resume</a></li>
-    <li><a href="/colophon">🛠️ Colophon</a></li>
-    <li><a href="https://home.nihars.com">🏠 Homelab</a></li>
-    <li><a href="/friends">😎 Friends</a></li>
-  </ul>
-</section>
-<hr />
-<h2>📚 Fun & Projects</h2>
-<section>
-  <ul>
-    <li><a href="/anime">📺 Anime</a></li>
-    <li><a href="/domain">🌐 Domains</a></li>
-    <li><a href="https://home.nihars.com">📡Nimory Homelab</a></li>
-    <li><a href="/uses">🖥️ My Setup</a></li>
-    <li><a href="https://health.nihars.com">💪Health</a></li>
-  </ul>
-</section>
-<hr />
-<p>Feel free to explore and reach out if you have any questions or suggestions!</p>
+Everything I've put on the internet, in one place.
+
+## Things I run
+
+- [📡 Nimory](https://home.nihars.com) homelab dashboard
+- [💰 Arthik](https://arthik.nihars.com) personal finance
+- [🗂️ Natlas](https://data.nihars.com) personal data atlas
+- [📝 Notes](https://notes.nihars.com) my notes app
+- [💪 Health](https://health.nihars.com) runs and workouts
+
+## On this site
+
+- [🧑 About me](/nihar)
+- [⏳ Now](/now)
+- [🖥️ Uses](/uses)
+- [📄 Resume](/resume)
+- [🛠️ Colophon](/colophon)
+- [😎 Friends](/friends)
+- [🌐 Domains](/domain)
+- [📺 Anime](/anime)
+- [🎨 Old websites](/website_collection.html)
+- [📡 Feed](/rss.xml)
+
+## Code
+
+- [🦊 GitLab](https://gitlab.com/niharokz)
+- [💻 GitHub](https://github.com/niharokz)
+- [🧱 Codeberg](https://codeberg.org/niharokz)
+- [🐍 PyPI](https://pypi.org/project/rynz/)
+
+## Elsewhere
+
+- [📧 Email](mailto:hi@nihars.com)
+- [🐘 Mastodon](https://fosstodon.org/@nihar)
+- [🐦 X / Twitter](https://twitter.com/niharokz)
+- [📸 Instagram](https://instagram.com/nihsama)
+- [📱 Telegram](https://t.me/niharokz)
+- [💼 LinkedIn](https://www.linkedin.com/in/niharsamantaray/)
+- [🎮 Discord](https://discord.com/users/rynktank)
+
+Missing something, or a link that's gone stale? Tell me at [hi@nihars.com](mailto:hi@nihars.com).
