@@ -1,0 +1,9 @@
+# nihar's page on gemini
+
+Namaste! I'm Nihar, a hobbyist systems programmer from India.
+
+## Places to get me:
+=> https://nih.ar Website
+=> mailto:hi@nihars.com Email nihar (hi@nihars.com)
+=> https://codeberg.org/niharokz My Git
+=> https://fosstodon.org/@nihar Mastodon

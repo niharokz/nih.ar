@@ -1,0 +1,90 @@
+# rynz.yml — migrated from rynz 2.0 config.yml. `rynz config` shows every setting.
+
+site:
+  title: nih.ar
+  name: nihar's page on the internet
+  description: Nihar Samantaray is a banking software developer from India who writes
+    about Linux, self-hosting, his homelab and the small tools he builds.
+  url: https://nih.ar
+  language: en-IN
+  author:
+    name: Nihar Samantaray
+    email: hi@nihars.com
+    job_title: Technical Lead
+    same_as:
+    - https://gitlab.com/niharokz
+    - https://github.com/niharokz
+    - https://codeberg.org/niharokz
+    - https://fosstodon.org/@nihar
+    - https://www.linkedin.com/in/niharsamantaray/
+  logo: /logo_256x256.png
+paths:
+  static: resource
+content:
+  urls: clean
+  sort: updated
+  toc: false
+dates:
+  show: updated
+  format: '%d %b %Y'
+  updated_label: Last updated
+seo:
+  title_template: '{title}'
+  default_image: /og.png
+  og_image: auto
+feeds:
+  rss:
+    full_content: true
+tags:
+  enabled: true
+  path: tags
+  title: 'Browse Notes by Topic: Linux, Homelab, Shell and More'
+  description: Every topic I write about on nih.ar, from Linux and the shell to self-hosting,
+    my homelab, security, AI and programming, with the number of notes in each.
+  tag_title: 'Notes Tagged #{tag}: Write-ups by Nihar Samantaray'
+  tag_description: Every note on nih.ar tagged {tag}, newest first. Practical write-ups
+    from Nihar Samantaray's Linux, homelab and programming notebook.
+archive:
+  enabled: true
+  output: notes
+  title: 'All Notes by Year: Linux, Homelab and Programming'
+  description: 'Every note on nih.ar, newest first and grouped by year: Linux guides,
+    self-hosting and homelab write-ups, shell tips, AI and programming essays since
+    2016.'
+llms:
+  enabled: true
+  note: "Personal site of Nihar Samantaray. Plain HTML, no JavaScript, no tracking. Content is CC BY 4.0."
+  about:
+  - nihar
+  - now
+  - uses
+  - projects
+  - link
+  - colophon
+  - resume
+  - privacy
+gemini:
+  enabled: true
+indexnow:
+  enabled: true
+  key: 5e1e0794f9aec601f786cc76103adfd2
+humans_txt:
+  enabled: true
+security_txt:
+  enabled: true
+  contact: mailto:hi@nihars.com
+robots:
+  ai: allow
+  list_ai: true
+  extra: |-
+    # Content is CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+    # A plain-text map of the site for AI tools lives at /llms.txt
+hosting:
+  target: gitlab-pages
+check:
+  stale:
+    pages: [now]
+    after_days: 90
+theme_options:
+  color_dark: "#071012"
+  color_light: "#f4f8f7"

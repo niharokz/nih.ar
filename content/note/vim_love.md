@@ -1,8 +1,10 @@
 ---
 title: "Why I Really Really Really Love Vim (and Neovim)"
-subtitle: "Why Vim and Neovim became my editor, plus a reference of the commands I use most: motions, registers, macros and buffers."
-tags: [home, tools]
-date: 2018-12-18
+description: "Why Vim and Neovim became my editor, plus a reference of the commands I use most: motions, registers, macros and buffers."
+type: post
+tags: [tools]
+created: 2018-12-18
+updated: 2018-12-18
 ---
 
 For the past five years, vi editor has been a trusty companion, saving me from the hassle of copying files between servers and local machines. Despite being aware of Vim's existence, I never bothered to give it a try.

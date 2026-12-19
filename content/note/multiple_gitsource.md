@@ -1,8 +1,10 @@
 ---
 title: "Sync One Repo to GitLab, GitHub and Codeberg from the CLI"
-subtitle: "Push and pull one repository to GitLab, GitHub and Codeberg from the command line, keeping the three independent instead of mirrored."
-tags: [home, git, shell]
-date: 2021-02-14
+description: "Push and pull one repository to GitLab, GitHub and Codeberg from the command line, keeping the three independent instead of mirrored."
+type: post
+tags: [git, shell]
+created: 2021-02-14
+updated: 2021-02-14
 ---
 
 This article focuses on syncing GitLab, GitHub, and Codeberg directly from the command line using git pull or push commands. Unlike mirrored repositories, these repositories will remain independent of each other, eliminating the need for different remote names.

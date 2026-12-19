@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{# /tags/<tag>: one dated list, newest first, as before #}
+{% block title %}<h1>#{{ list.tag }}</h1>{% endblock %}
+{% block main %}
+<article>
+<p>Notes about {{ list.tag }}, newest first. See every <a href="/{{ config.tags.path }}">topic</a> or <a href="/{{ config.archive.output }}">all notes</a>.</p>
+<ul>
+{% for post in list.items %}
+<li><a href="{{ post.url }}">{{ post.title }}</a> <time datetime="{{ post.last_updated | iso }}">{{ post.last_updated | iso }}</time></li>
+{% endfor %}
+</ul>
+</article>
+{% endblock %}

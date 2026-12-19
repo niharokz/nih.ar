@@ -1,8 +1,10 @@
 ---
 title: "Speed Up Your Command Line with Bash Aliases"
-subtitle: "The Bash aliases I use every day for git, ls, Neovim, Python virtual environments and system info: fewer keystrokes, fewer typos, faster work."
-tags: [home, linux, shell]
-date: 2024-06-09
+description: "The Bash aliases I use every day for git, ls, Neovim, Python virtual environments and system info: fewer keystrokes, fewer typos, faster work."
+type: post
+tags: [linux, shell]
+created: 2024-06-09
+updated: 2024-06-09
 toc: true
 ---
 

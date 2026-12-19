@@ -1,8 +1,7 @@
 ---
 title: "Websites I Built Years Ago: A Look Back at My Early Web Work"
-subtitle: "Screenshots of websites and blogs I designed in my early web years, from conference and student summit sites to small business pages and old Blogspot blogs."
+description: "Screenshots of websites and blogs I designed in my early web years, from conference and student summit sites to small business pages and old Blogspot blogs."
 tags: []
-date: 2017-01-26
 ---
 
 Not being a front-end developer, I might be a fish out of water here. Nevertheless, let me take you on a trip down memory lane with some relics from my past web endeavors.

@@ -1,0 +1,8 @@
+{# nih.ar post cards: older, newer, all notes #}
+{% if page.is_post %}
+<nav aria-label="More notes">
+{% if page.prev %}<a href="{{ page.prev.url }}" rel="prev"><small>← older</small> {{ page.prev.title }}</a>{% endif %}
+{% if page.next %}<a href="{{ page.next.url }}" rel="next"><small>newer →</small> {{ page.next.title }}</a>{% endif %}
+<a href="/{{ config.archive.output }}"><small>everything</small> All notes</a>
+</nav>
+{% endif %}

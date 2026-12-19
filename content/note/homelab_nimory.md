@@ -1,8 +1,10 @@
 ---
 title: "nimory: How I Run My Own Internet at Home"
-subtitle: "How I run files, photos, notes, finance and a self-hosted AI on one home server with Go apps, Docker, Caddy and a Cloudflare Tunnel."
-tags: [home, homelab, self-hosting]
-date: 2026-06-06
+description: "How I run files, photos, notes, finance and a self-hosted AI on one home server with Go apps, Docker, Caddy and a Cloudflare Tunnel."
+type: post
+tags: [homelab, self-hosting]
+created: 2026-06-06
+updated: 2026-06-06
 toc: true
 ---
 

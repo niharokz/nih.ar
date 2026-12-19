@@ -1,8 +1,10 @@
 ---
 title: "Hello, World! Welcome to My Blog"
-subtitle: "My very first post on this blog, from 2016: why starting a blog is harder than it looks, and what I planned to write about here — Linux, code and life."
-tags: [home, life]
-date: 2016-06-06
+description: "My very first post on this blog, from 2016: why starting a blog is harder than it looks, and what I planned to write about here — Linux, code and life."
+type: post
+tags: [life]
+created: 2016-06-06
+updated: 2016-06-06
 ---
 
 Welcome to my humble blog! Your presence here truly warms my heart. I never anticipated much traffic on this corner of the internet, but seeing you here proves me happily wrong.

@@ -1,8 +1,7 @@
 ---
 title: "About Nihar Samantaray: Developer, Tinkerer and Runner"
-subtitle: "Nihar Samantaray is a technical lead, hobbyist programmer and self-hosting enthusiast from India who enjoys building things, running and travelling."
+description: "Nihar Samantaray is a technical lead, hobbyist programmer and self-hosting enthusiast from India who enjoys building things, running and travelling."
 tags: []
-date: 2026-12-19
 ---
 
 ![Nihar Samantaray](nihar.webp)

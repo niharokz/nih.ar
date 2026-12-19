@@ -1,8 +1,7 @@
 ---
 title: "Privacy Policy: No Cookies, No Tracking, No JavaScript"
-subtitle: "nih.ar collects nothing: no cookies, no JavaScript, no analytics and no tracking. Who else sees your visit, and how the content and code are licensed."
+description: "nih.ar collects nothing: no cookies, no JavaScript, no analytics and no tracking. Who else sees your visit, and how the content and code are licensed."
 tags: []
-date: 2026-12-19
 ---
 
 ## What this site collects

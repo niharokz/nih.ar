@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{# /notes and /tags: short visible heading and intro; list.title and list.description go to <title> and meta #}
+{% block title %}<h1>{% if list.kind == "tags" %}Topics{% else %}All notes{% endif %}</h1>{% endblock %}
+{% block main %}
+<article>
+{% if list.kind == "tags" %}
+<p>Pick a topic, or see <a href="/{{ config.archive.output }}">all notes</a> by year.</p>
+<ul>
+{% for tag, count, url in list.tags %}
+<li><a href="{{ url }}">#{{ tag }}</a> {{ count }} {{ "note" if count == 1 else "notes" }}</li>
+{% endfor %}
+</ul>
+{% else %}
+<p>Everything I have written here since 2016, newest first. Browse by <a href="/{{ config.tags.path }}">topic</a> or follow the <a href="/{{ config.feeds.rss.output }}">feed</a>.</p>
+{% for year, posts in list.groups %}
+<h2>{{ year }}</h2>
+<ul>
+{% for post in posts %}
+<li><a href="{{ post.url }}">{{ post.title }}</a> <time datetime="{{ post.last_updated | iso }}">{{ post.last_updated | iso }}</time></li>
+{% endfor %}
+</ul>
+{% endfor %}
+{% endif %}
+</article>
+{% endblock %}
