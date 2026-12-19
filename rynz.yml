@@ -32,6 +32,7 @@ seo:
   title_template: '{title}'
   default_image: /og.png
   og_image: auto
+  structured_data: false
 feeds:
   rss:
     full_content: true
