@@ -1,8 +1,7 @@
 ---
 title: "Domains I Own: nih.ar, nihars.com, nihars.in and rynz.de"
-subtitle: "The four domains Nihar Samantaray owns — nih.ar, nihars.com, nihars.in and rynz.de — what each one is used for, and where the older websites went."
+description: "The four domains Nihar Samantaray owns — nih.ar, nihars.com, nihars.in and rynz.de — what each one is used for, and where the older websites went."
 tags: []
-date: 2026-12-19
 ---
 
 Four domains, one person. Here's what each one does.

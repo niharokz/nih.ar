@@ -1,8 +1,7 @@
 ---
 title: "What I Use: Hardware, Software, Homelab and Services"
-subtitle: "The hardware, operating systems, editors, apps, homelab services and subscriptions I use every day, from Debian, dwm and Neovim to Syncthing and Zoho Mail."
+description: "The hardware, operating systems, editors, apps, homelab services and subscriptions I use every day, from Debian, dwm and Neovim to Syncthing and Zoho Mail."
 tags: []
-date: 2026-12-19
 ---
 
 The hardware and software I use every day, at work and at home. It changes now and then, and this page changes with it.

@@ -1,8 +1,10 @@
 ---
 title: "An Automated Setup Script for a Fresh Linux Server"
-subtitle: "One script that sets up a fresh Linux server with zsh, Neovim, git, nginx, certbot and Python, so a new machine is ready to use in minutes, not hours."
-tags: [home, linux, self-hosting, shell]
-date: 2024-01-26
+description: "One script that sets up a fresh Linux server with zsh, Neovim, git, nginx, certbot and Python, so a new machine is ready to use in minutes, not hours."
+type: post
+tags: [linux, self-hosting, shell]
+created: 2024-01-26
+updated: 2024-01-26
 toc: true
 ---
 

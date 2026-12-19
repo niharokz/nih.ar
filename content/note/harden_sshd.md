@@ -1,8 +1,10 @@
 ---
 title: "Hardening SSH on a Linux Server: A Step-by-Step Guide"
-subtitle: "Harden SSH on a Linux server: change the port, disable root and password logins, use keys only, limit users and set idle timeouts."
-tags: [home, linux, security]
-date: 2024-04-15
+description: "Harden SSH on a Linux server: change the port, disable root and password logins, use keys only, limit users and set idle timeouts."
+type: post
+tags: [linux, security]
+created: 2024-04-15
+updated: 2024-04-15
 toc: true
 ---
 

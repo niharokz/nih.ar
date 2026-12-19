@@ -1,8 +1,10 @@
 ---
 title: "Organizing Your Linux Home Folder with XDG Base Directories"
-subtitle: "Declutter your Linux home folder with the XDG Base Directory spec: which variables to set and where each app's config, data and cache files go."
-tags: [home, linux]
-date: 2021-05-07
+description: "Declutter your Linux home folder with the XDG Base Directory spec: which variables to set and where each app's config, data and cache files go."
+type: post
+tags: [linux]
+created: 2021-05-07
+updated: 2021-05-07
 ---
         
 

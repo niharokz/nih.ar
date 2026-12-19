@@ -1,8 +1,7 @@
 ---
 title: "What I'm Doing Now: December 2026"
-subtitle: "What Nihar Samantaray is focused on right now: half marathon training, work at Aziro, and the apps he builds and runs on his own homelab server."
+description: "What Nihar Samantaray is focused on right now: half marathon training, work at Aziro, and the apps he builds and runs on his own homelab server."
 tags: []
-date: 2026-12-19
 ---
 
 ## December 2026

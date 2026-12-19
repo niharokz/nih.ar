@@ -1,8 +1,10 @@
 ---
 title: "Markdown Is My AI's Memory: Plain Files, No Vector Database"
-subtitle: "Why the self-hosted AI on my homelab remembers things through plain Markdown files in an Obsidian vault instead of a vector database, and how it works."
-tags: [home, ai, homelab]
-date: 2026-10-24
+description: "Why the self-hosted AI on my homelab remembers things through plain Markdown files in an Obsidian vault instead of a vector database, and how it works."
+type: post
+tags: [ai, homelab]
+created: 2026-10-24
+updated: 2026-10-24
 toc: true
 ---
 

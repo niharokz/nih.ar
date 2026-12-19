@@ -1,8 +1,10 @@
 ---
 title: "Pick the Problem, Not the Programming Language"
-subtitle: "After C, Python, Rust, Haskell, Go and Nim, here's why I let the problem choose the programming language, instead of habit or hype choosing it for me."
-tags: [home, programming]
-date: 2020-08-29
+description: "After C, Python, Rust, Haskell, Go and Nim, here's why I let the problem choose the programming language, instead of habit or hype choosing it for me."
+type: post
+tags: [programming]
+created: 2020-08-29
+updated: 2020-08-29
 ---
 
 

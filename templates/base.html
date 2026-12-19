@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+{# nih.ar base: same header and footer on every page; markup matches resource/nss.css #}
+<html lang="{{ site.language }}">
+<head>
+{% block head %}
+{% include "rynz/head.html" %}
+{% endblock %}
+</head>
+<body>
+<header>
+{% block title %}<h1>{{ page.title }}</h1>{% endblock %}
+{{ header }}
+</header>
+{% block main %}{% endblock %}
+<footer>
+{{ footer }}
+</footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{# home: the only page with <main>; child order is what nss.css lays out centre-first #}
+{% extends "base.html" %}
+{% block head %}
+{{ super() }}
+<link rel="preload" href="/nihars.webp" as="image" type="image/webp" fetchpriority="high">
+{% endblock %}
+{% block title %}<h1><a href="/"><img src="/nihars.webp" alt="{{ site.author.name }}" width="192" height="192" fetchpriority="high"> {{ site.title | lower }} </a></h1>{% endblock %}
+{% block main %}
+<main>
+{{ content }}
+<ul>
+{% for post in list.items %}
+<li><time datetime="{{ post.last_updated | iso }}">{{ post.last_updated | iso }}</time> -- <a href="{{ post.url }}"> {{ post.title | lower }} </a></li>
+{% endfor %}
+<li><a href="/{{ config.archive.output }}">all {{ site.posts | length }} notes →</a></li>
+</ul>
+</main>
+<section>
+{{ partial("home-footer") }}
+</section>
+{% endblock %}

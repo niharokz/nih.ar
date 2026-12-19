@@ -1,0 +1,16 @@
+{# page: like a post, without reading time or cards #}
+{% extends "base.html" %}
+{% block main %}
+<article>
+{% include "rynz/meta.html" %}
+{% include "rynz/toc.html" %}
+{{ content }}
+{% if page.data is iterable and page.data is not string and page.data is not mapping %}
+<ul>
+{% for item in page.data %}
+<li>{% if item.url %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}<strong>{{ item.title }}</strong>{% endif %}{% if item.description %} {{ item.description }}{% endif %}</li>
+{% endfor %}
+</ul>
+{% endif %}
+</article>
+{% endblock %}

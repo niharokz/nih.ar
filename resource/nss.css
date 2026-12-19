@@ -890,3 +890,25 @@ body:has(> main) > footer { animation: fadein 1s .9s both; }
   header > nav, footer { display: none; }
   pre { white-space: pre-wrap; background-image: none; padding-top: 1rem; }
 }
+
+/* ---------- rynz 2.1 additions ---------- */
+/* heading # anchors: quiet until hover, and they take no width so headings never re-wrap */
+:is(h2, h3, h4) > a[aria-label="Link to this section"] { display: inline-block; width: 0; white-space: nowrap; transform: translateX(.35em); font: 600 .7em var(--mono); color: var(--mute); text-decoration: none; opacity: 0; transition: opacity .2s; }
+:is(h2, h3, h4):hover > a[aria-label="Link to this section"], :is(h2, h3, h4) > a[aria-label="Link to this section"]:focus-visible { opacity: 1; }
+/* code tokens inside pre code (plain elements, no classes) */
+pre { --str: #d6b25e; }
+@media (prefers-color-scheme: light) { pre { --str: #8a6a12; } }
+pre code :is(b, i, samp, var, strong, em, mark) { font: inherit; padding: 0; border: 0; border-radius: 0; background: none; color: inherit; white-space: inherit; }
+pre code b { color: var(--ink); font-weight: 600; }
+pre code i { color: var(--mute); font-style: italic; }
+pre code samp { color: var(--str); }
+pre code var { color: var(--hot); }
+pre code :is(strong, em) { color: var(--fg); font-weight: 600; }
+pre code ins { display: inline-block; width: 100%; text-decoration: none; background: color-mix(in srgb, var(--acc) 18%, transparent); }
+pre code del { display: inline-block; width: 100%; text-decoration: none; background: color-mix(in srgb, var(--hot) 16%, transparent); }
+pre code mark { background: color-mix(in srgb, var(--hot) 28%, transparent); }
+/* callouts (> [!NOTE]) and captioned figures */
+article aside { margin: 0 0 1.2em; padding: .85rem 1.1rem; border: 1px solid var(--line); border-left: 3px solid var(--acc); border-radius: var(--r); background: var(--bg2); }
+article aside > strong:first-child { display: block; margin-bottom: .3rem; font: 600 .75rem var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--ink); }
+figure { margin: 0 0 1.2em; }
+figcaption { margin-top: .5rem; text-align: center; font: .78rem var(--mono); color: var(--mute); }

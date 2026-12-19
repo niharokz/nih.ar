@@ -1,0 +1,10 @@
+{# post: meta line, optional contents box, body, then older/newer cards #}
+{% extends "base.html" %}
+{% block main %}
+<article>
+{% include "rynz/meta.html" %}
+{% include "rynz/toc.html" %}
+{{ content }}
+{% include "rynz/prevnext.html" %}
+</article>
+{% endblock %}

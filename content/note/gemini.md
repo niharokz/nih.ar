@@ -1,8 +1,10 @@
 ---
 title: "Self-Hosting Your Own Gemini Capsule on Linux"
-subtitle: "What the Gemini protocol is and how to self-host a Gemini capsule next to your website, on port 1965, with its own user and a simple directory layout."
-tags: [home, self-hosting]
-date: 2022-03-23
+description: "What the Gemini protocol is and how to self-host a Gemini capsule next to your website, on port 1965, with its own user and a simple directory layout."
+type: post
+tags: [self-hosting]
+created: 2022-03-23
+updated: 2022-03-23
 ---
 
 

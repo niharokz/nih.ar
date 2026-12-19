@@ -1,5 +1,5 @@
 public
-gem
-*.bak
-.rynz-cache.json
 public-*/
+*.bak
+.rynz/
+.rynz-cache.json
