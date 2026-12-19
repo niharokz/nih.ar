@@ -73,6 +73,8 @@ humans_txt:
 security_txt:
   enabled: true
   contact: mailto:hi@nihars.com
+  expires_days: 180
+  preferred_languages: en
 robots:
   ai: allow
   list_ai: true

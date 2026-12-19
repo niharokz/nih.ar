@@ -152,21 +152,6 @@ header > h1::after {
   background: linear-gradient(90deg, var(--acc), var(--ink));
 }
 
-/* reading progress bar (pages with an article) */
-body:has(> article)::before {
-  content: "";
-  position: fixed;
-  inset: 0 0 auto;
-  z-index: 20;
-  height: 3px;
-  transform-origin: 0 50%;
-  transform: scaleX(0);
-  background: linear-gradient(90deg, var(--acc), var(--ink));
-}
-@supports (animation-timeline: scroll()) {
-  body:has(> article)::before { animation: progress linear both; animation-timeline: scroll(root); }
-}
-@keyframes progress { to { transform: scaleX(1); } }
 /* soft glow behind every title */
 body:has(> article)::after {
   content: "";
@@ -556,7 +541,6 @@ body:has(> main) header > h1::before {
   border-radius: 50%;
   background: conic-gradient(from 0deg, transparent 0 55%, var(--acc) 75%, var(--ink) 92%, #d6fff8 99%, transparent 100%);
   -webkit-mask: radial-gradient(closest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
-  mask: radial-gradient(closest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
   filter: drop-shadow(0 0 6px var(--ink));
   animation: fadein 1s .9s both, spin 3.2s linear infinite;
 }
@@ -577,7 +561,6 @@ body:has(> main) header > h1::after {
     radial-gradient(circle at 50% 100%, var(--acc) 0 3px, transparent 4px),
     repeating-conic-gradient(var(--line) 0 3deg, transparent 3deg 8deg);
   -webkit-mask: radial-gradient(closest-side, transparent calc(100% - 6px), #000 calc(100% - 5px));
-  mask: radial-gradient(closest-side, transparent calc(100% - 6px), #000 calc(100% - 5px));
   animation: fadein 1s 1.1s both, spin-rev 30s linear infinite;
 }
 @keyframes spin { to { rotate: 1turn; } }
@@ -856,7 +839,6 @@ body:has(> main) > footer { animation: fadein 1s .9s both; }
     pointer-events: none;
     background: repeating-radial-gradient(circle at 50% 46%, transparent 0 7.5rem, rgba(58, 128, 122, .08) 7.5rem calc(7.5rem + 1px));
     -webkit-mask: radial-gradient(circle at 50% 46%, #000 0 26rem, transparent 40rem);
-    mask: radial-gradient(circle at 50% 46%, #000 0 26rem, transparent 40rem);
     animation: fadein 2s .4s both;
   }
 }

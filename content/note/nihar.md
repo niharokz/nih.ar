@@ -4,7 +4,7 @@ description: "Nihar Samantaray is a technical lead, hobbyist programmer and self
 tags: []
 ---
 
-![Nihar Samantaray](nihar.webp)
+![Nihar Samantaray](/nihar.webp)
 
 ## Hey there! 👋
 
