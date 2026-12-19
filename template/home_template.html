@@ -1,40 +1,25 @@
 <!DOCTYPE html>
-<html lang="en-IN">
-
+<html lang="{{ config.language }}">
 <head>
-<meta charset="utf-8">
-<title>{{ config.get('site-title') }}</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="{{ config.description }}">
-<link rel="shortcut icon" href="{{ config.get('fav') }}" />
-<link rel="canonical" href="{{ config.url }}/">
-<meta property="og:title" content="{{ config.get('site-title') }}" />
-<meta property="og:description" content="{{ config.description }}" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="{{ config.url }}/" />
-<meta property="og:image" content="{{ config.image | absolute_url }}" />
-<meta property="og:site_name" content="{{ config.get('site-title') }}" />
-<meta property="og:locale" content="en_IN" />
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="{{ config.get('site-title') }}" />
-<meta name="twitter:description" content="{{ config.description }}" />
-<meta name="twitter:image" content="{{ config.image | absolute_url }}" />
-<meta name="author" content="Nihar Samantaray">
-<link rel="alternate" type="application/rss+xml" title="{{ config.get('site-title') }}" href="/rss.xml">
-<link rel="stylesheet" type="text/css" media="screen" href="{{ config.get('css') }}" />
+{% set doc_title = config.get('site-title') %}
+{% set doc_desc = config.description %}
+{% include "head.html" %}
+<link rel="preload" href="/nihars.webp" as="image" type="image/webp" fetchpriority="high">
 </head>
-
 <body>
 <header>
-<h1><a href="/"><img src="nihars.webp" alt="Nihar" width="280" height="280" fetchpriority="high">{% filter lower %} {{ title }} {% endfilter %}</a></h1>
+<h1><a href="/"><img src="/nihars.webp" alt="Nihar Samantaray" width="192" height="192" fetchpriority="high">{% filter lower %} {{ title }} {% endfilter %}</a></h1>
 {{ header }}
 </header>
-<section>
-{{article}}
-<ul>{% for post in posts %}{% if "home" in post.tags %}
-<li><time>{{ post.date.strftime('%Y-%m-%d') }}</time> -- <a href="{{ post.url }}">{% filter lower %} {{ post.title }} {% endfilter %}</a></li>{% endif %}{% endfor %}
+<main>
+{{ article }}
+<ul>
+{% for post in site.posts[:12] %}
+<li><time datetime="{{ post.last_updated | iso }}">{{ post.last_updated | date }}</time> -- <a href="{{ post.url }}">{% filter lower %} {{ post.title }} {% endfilter %}</a></li>
+{% endfor %}
+<li><a href="/notes">all {{ site.posts | length }} notes →</a></li>
 </ul>
-</section>
+</main>
 <section>
 {{ config.get('homefooter') }}
 </section>

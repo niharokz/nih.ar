@@ -1,8 +1,9 @@
 ---
-title : "Hardening SSH: A Step-by-Step Guide"
-subtitle : "Harden SSH on a Linux server: change the port, disable root and password logins, use keys only, limit users and set idle timeouts."
-tags: [note,home]
-date : 2024-04-15
+title: "Hardening SSH on a Linux Server: A Step-by-Step Guide"
+subtitle: "Harden SSH on a Linux server: change the port, disable root and password logins, use keys only, limit users and set idle timeouts."
+tags: [home, linux, security]
+date: 2024-04-15
+toc: true
 ---
 
 In today’s digital landscape, securing your server is more critical than ever. One of the fundamental aspects of server security is ensuring your SSH (Secure Shell) configuration is robust and resistant to unauthorized access. This guide will walk you through essential steps to harden your SSH server (sshd), enhancing its security and protecting your valuable data.

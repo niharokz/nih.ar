@@ -1,8 +1,8 @@
 ---
-title : "About this website"
-subtitle : "How nih.ar is built: plain HTML from the rynz static site generator, a class-free stylesheet, no JavaScript and no tracking."
-tags: [note,general]
-date : 2026-10-05
+title: "How This Website Is Built: rynz, nss and No JavaScript"
+subtitle: "How nih.ar is built: plain HTML from the rynz static site generator, a class-free stylesheet, no JavaScript, no tracking and hosting on GitLab Pages."
+tags: []
+date: 2026-10-05
 ---
 
 This site is a testament to the power of open-source and public-domain resources.

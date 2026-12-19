@@ -1,0 +1,13 @@
+/* TEAM */
+Built by: Nihar Samantaray
+Site: https://nih.ar
+Contact: hi [at] nihars.com
+From: India
+
+/* SITE */
+Generator: rynz (https://pypi.org/project/rynz/)
+Stylesheet: nss, hand-written, no classes
+JavaScript: none
+Tracking: none
+Hosting: GitLab Pages behind Cloudflare
+Licence: CC BY 4.0 (content), MIT (code)

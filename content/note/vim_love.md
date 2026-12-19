@@ -1,7 +1,7 @@
 ---
-title: Why I Really Really Really Love VIM!
+title: "Why I Really Really Really Love Vim (and Neovim)"
 subtitle: "Why Vim and Neovim became my editor, plus a reference of the commands I use most: motions, registers, macros and buffers."
-tags: [note,home]
+tags: [home, tools]
 date: 2018-12-18
 ---
 

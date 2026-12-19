@@ -1,8 +1,8 @@
 ---
-title : "Hello, World! Welcome to My Blog!"
-subtitle : "Writing the first post for a blog is often a struggle, isn't it? After spending a lot of time thinking and googling, I concluded that there is no foolproof way to start a blog."
-tags: [note,home]
-date : 2016-06-06
+title: "Hello, World! Welcome to My Blog"
+subtitle: "My very first post on this blog, from 2016: why starting a blog is harder than it looks, and what I planned to write about here — Linux, code and life."
+tags: [home, life]
+date: 2016-06-06
 ---
 
 Welcome to my humble blog! Your presence here truly warms my heart. I never anticipated much traffic on this corner of the internet, but seeing you here proves me happily wrong.

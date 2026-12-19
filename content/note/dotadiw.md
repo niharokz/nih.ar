@@ -1,8 +1,8 @@
 ---
-title : "Back to Basics: Do One Thing and Do It Well"
-subtitle : "Software keeps growing as hardware gets faster. A case for the Unix rule DOTADIW: do one thing and do it well."
-tags: [note,home]
-date : 2019-03-26
+title: "Back to Basics: Do One Thing and Do It Well"
+subtitle: "Software keeps growing as hardware gets faster. A case for the old Unix rule DOTADIW — do one thing and do it well — in the tools we build and use."
+tags: [home, programming]
+date: 2019-03-26
 ---
 
 

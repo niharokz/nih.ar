@@ -1,0 +1,83 @@
+{# shared <head> for every page; set `doc_title`, `doc_desc` and `doc_type` before including #}
+{% set is_home = page.slug == "index" %}
+{% set is_post = config.posts.tag in page.tags %}
+{% set doc_url = config.url ~ "/" if is_home else page.permalink %}
+{% set doc_img = (page.image or "/og.png") | absolute_url %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ doc_title }}</title>
+<meta name="description" content="{{ doc_desc | e }}">
+<meta name="author" content="{{ config.author }}">
+{% if page.noindex %}
+<meta name="robots" content="noindex">
+{% else %}
+<link rel="canonical" href="{{ doc_url }}">
+{% endif %}
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#071012" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f8f7" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:site_name" content="{{ config.get('site-title') }}">
+<meta property="og:locale" content="en_IN">
+<meta property="og:type" content="{{ 'article' if is_post else 'website' }}">
+<meta property="og:title" content="{{ doc_title | e }}">
+<meta property="og:description" content="{{ doc_desc | e }}">
+<meta property="og:url" content="{{ doc_url }}">
+<meta property="og:image" content="{{ doc_img }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="nih.ar — nihar's page on the internet">
+{% if is_post and page.date %}
+<meta property="article:published_time" content="{{ page.date | iso }}">
+<meta property="article:modified_time" content="{{ page.last_updated | iso }}">
+<meta property="article:author" content="{{ config.url }}/nihar">
+{% endif %}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ doc_title | e }}">
+<meta name="twitter:description" content="{{ doc_desc | e }}">
+<meta name="twitter:image" content="{{ doc_img }}">
+<link rel="alternate" type="application/rss+xml" title="{{ config.get('site-title') }}" href="/rss.xml">
+<link rel="stylesheet" href="/{{ config.get('css') }}">
+{# structured data: data for search engines, not executable JavaScript #}
+{% if is_home %}
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type": "WebSite", "@id": config.url ~ "/#website", "url": config.url ~ "/", "name": config.get('site-title'),
+     "description": config.description, "inLanguage": config.language, "publisher": {"@id": config.url ~ "/#person"}},
+    {"@type": "Person", "@id": config.url ~ "/#person", "name": config.author, "url": config.url ~ "/",
+     "image": config.url ~ "/logo_256x256.png", "email": "mailto:" ~ config.email, "jobTitle": "Technical Lead",
+     "sameAs": ["https://gitlab.com/niharokz", "https://github.com/niharokz", "https://codeberg.org/niharokz",
+                "https://fosstodon.org/@nihar", "https://www.linkedin.com/in/niharsamantaray/"]}
+  ]
+} | tojson }}</script>
+{% elif is_post %}
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": page.title,
+  "description": doc_desc,
+  "url": doc_url,
+  "mainEntityOfPage": doc_url,
+  "image": doc_img,
+  "datePublished": page.date | iso,
+  "dateModified": page.last_updated | iso,
+  "inLanguage": config.language,
+  "keywords": page.tags | reject("equalto", config.posts.tag) | join(", "),
+  "author": {"@type": "Person", "name": config.author, "url": config.url ~ "/nihar"},
+  "publisher": {"@type": "Person", "name": config.author, "url": config.url ~ "/"}
+} | tojson }}</script>
+{% elif not page.noindex %}
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": doc_title,
+  "description": doc_desc,
+  "url": doc_url,
+  "inLanguage": config.language,
+  "isPartOf": {"@type": "WebSite", "url": config.url ~ "/", "name": config.get('site-title')}
+} | tojson }}</script>
+{% endif %}
+{{ page.head if not is_home else "" }}

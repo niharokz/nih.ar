@@ -1,8 +1,8 @@
 ---
-title : "Privacy Policy"
-subtitle : "nih.ar has no cookies, no JavaScript, no analytics and no tracking. Content is licensed CC BY 4.0 and code under MIT."
-tags: [general]
-date : 2026-12-19
+title: "Privacy Policy: No Cookies, No Tracking, No JavaScript"
+subtitle: "nih.ar collects nothing: no cookies, no JavaScript, no analytics and no tracking. Who else sees your visit, and how the content and code are licensed."
+tags: []
+date: 2026-12-19
 ---
 
 ## What this site collects

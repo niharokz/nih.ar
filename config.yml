@@ -8,13 +8,14 @@
 #       ██║ ╚████║██║██║  ██║██║  ██║██║  ██║███████║
 #       ╚═╝  ╚═══╝╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝
 #       DRAFTED BY [https://nih.ar] ON 27-02-2024.
-#       SOURCE [config.yml] LAST MODIFIED ON 27-02-2024.
+#       SOURCE [config.yml] LAST MODIFIED ON 19-12-2026.
 #
 
 # Required
 title: nih.ar
 url: https://nih.ar
-description: Personal webpage of Nihar Samantaray, a banking developer from India who is interested on Open Source projects and linux environment. He also writes technical stuffs.
+description: Nihar Samantaray is a banking software developer from India who writes about Linux, self-hosting, his homelab and the small tools he builds.
+author: Nihar Samantaray
 email: hi@nihars.com
 language: en-IN
 image: /logo_256x256.png       # default social preview image
@@ -40,10 +41,28 @@ partials:
 templates:
   note: note_template.html
   home: home_template.html
-  trim_blocks: false           # keep the templates' whitespace exactly as before
+  list: list_template.html     # /notes archive and /tags pages
+  trim_blocks: true            # strip blank lines left by template tags
+
+markdown:
+  highlight:
+    enabled: false             # plain <pre><code>, no inline style= ; nss.css styles code
 
 feed:
   template: feed_template.xml
+  full_content: true           # whole posts in rss.xml for readers and AI tools
+  tag_feeds: false
+
+tags:
+  enabled: true
+  path: tags                   # /tags and /tags/<tag>
+
+archive:
+  enabled: true
+  output: notes                # /notes, every post grouped by year
+
+plugins:
+  - plugins/llms.py            # writes /llms.txt and /llms-full.txt
 
 # Used by the templates
 site-title: nihar's page on the internet

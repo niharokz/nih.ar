@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="{{ config.language }}">
+<head>
+{% if years %}
+{% set doc_title = "All Notes by Year: Linux, Homelab and Programming" %}
+{% set doc_desc = "Every note on nih.ar, newest first and grouped by year: Linux guides, self-hosting and homelab write-ups, shell tips, AI and programming essays since 2016." %}
+{% elif all_tags %}
+{% set doc_title = "Browse Notes by Topic: Linux, Homelab, Shell and More" %}
+{% set doc_desc = "Every topic I write about on nih.ar, from Linux and the shell to self-hosting, my homelab, security, AI and programming, with the number of notes in each." %}
+{% else %}
+{% set doc_title = "Notes Tagged #" ~ list_tag ~ ": Write-ups by Nihar Samantaray" %}
+{% set doc_desc = "Every note on nih.ar tagged " ~ list_tag ~ ", newest first. Practical write-ups from Nihar Samantaray's Linux, homelab and programming notebook." %}
+{% endif %}
+{% include "head.html" %}
+</head>
+<body>
+<header>
+<h1>{% if years %}All notes{% elif all_tags %}Topics{% else %}#{{ list_tag }}{% endif %}</h1>
+{{ site.header }}
+</header>
+<article>
+{% if years %}
+<p>Everything I have written here since 2016, newest first. Browse by <a href="/tags">topic</a> or follow the <a href="/rss.xml">feed</a>.</p>
+{% for year, posts in years.items() %}
+<h2>{{ year }}</h2>
+<ul>
+{% for post in posts %}
+<li><a href="{{ post.url }}">{{ post.title }}</a> <time datetime="{{ post.last_updated | iso }}">{{ post.last_updated | date }}</time></li>
+{% endfor %}
+</ul>
+{% endfor %}
+{% elif all_tags %}
+<p>Pick a topic, or see <a href="/notes">all notes</a> by year.</p>
+<ul>
+{% for tag, pages in all_tags.items() %}
+<li><a href="{{ site.tag_url(tag) }}">#{{ tag }}</a> {{ pages | length }} {{ "note" if pages | length == 1 else "notes" }}</li>
+{% endfor %}
+</ul>
+{% else %}
+<p>Notes about {{ list_tag }}, newest first. See every <a href="/tags">topic</a> or <a href="/notes">all notes</a>.</p>
+<ul>
+{% for post in list_pages %}
+<li><a href="{{ post.url }}">{{ post.title }}</a> <time datetime="{{ post.last_updated | iso }}">{{ post.last_updated | date }}</time></li>
+{% endfor %}
+</ul>
+{% endif %}
+</article>
+<footer>
+{{ site.footer }}
+</footer>
+</body>
+</html>

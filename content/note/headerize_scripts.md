@@ -1,8 +1,9 @@
 ---
-title : "Headerize Your Bash Scripts"
-subtitle : "A small Bash tool that adds and updates a standard header in my shell scripts, so every script says what it does and when it changed."
-tags: [note,home]
-date : 2025-04-06
+title: "Headerize Your Bash Scripts with a Standard Header"
+subtitle: "A small Bash tool that adds and updates a standard header in my shell scripts, so every script says what it does and when it changed."
+tags: [home, shell]
+date: 2025-04-06
+toc: true
 ---
             
 If you've ever stumbled across my code — especially the shell scripts — you'll notice something consistent: they all start with a **bold ASCII header**.

@@ -1,8 +1,8 @@
 ---
-title : "Links"
-subtitle : "Everything on nih.ar in one place: my apps and homelab, pages on this site, and my profiles on GitLab, GitHub, Codeberg, Mastodon and more."
-tags: [note,general]
-date : 2026-12-19
+title: "Links: My Apps, Pages, Code and Social Profiles"
+subtitle: "Everything on nih.ar in one place: my apps and homelab, pages on this site, and my profiles on GitLab, GitHub, Codeberg, Mastodon and more."
+tags: []
+date: 2026-12-19
 ---
 
 Everything I've put on the internet, in one place.
@@ -25,7 +25,7 @@ Everything I've put on the internet, in one place.
 - [😎 Friends](/friends)
 - [🌐 Domains](/domain)
 - [📺 Anime](/anime)
-- [🎨 Old websites](/website_collection.html)
+- [🎨 Old websites](/website_collection)
 - [📡 Feed](/rss.xml)
 
 ## Code

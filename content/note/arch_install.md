@@ -1,8 +1,9 @@
 ---
-title : "Arch Linux Installation Guide"
-subtitle : "Install Arch Linux by hand in 12 steps, from a bootable USB and disk setup to GRUB, users and networking."
-tags: [note,home]
-date : 2023-09-16
+title: "Arch Linux Installation Guide: A Minimal Setup, Step by Step"
+subtitle: "Install Arch Linux by hand in 12 steps, from a bootable USB and disk partitioning to GRUB, users and networking — a minimal base you can build on."
+tags: [home, linux]
+date: 2023-09-16
+toc: true
 ---
             
 

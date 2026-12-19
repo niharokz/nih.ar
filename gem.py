@@ -8,7 +8,7 @@
 #       ██║ ╚████║██║██║  ██║██║  ██║██║  ██║███████║
 #       ╚═╝  ╚═══╝╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝
 #       DRAFTED BY [https://nih.ar] ON 20-06-2021.
-#       SOURCE [gem.py] LAST MODIFIED ON 19-10-2022.
+#       SOURCE [gem.py] LAST MODIFIED ON 19-12-2026.
 #
 
 from yaml import safe_load
@@ -35,6 +35,8 @@ try:
         config = safe_load(conf.read())
         for key,val in config.items():
             globals()[key] = val
+        # rynz 2.0 config keeps the content folder under paths.content
+        content_path = config.get('paths', {}).get('content', 'content')
 
     logs = []
     for note in glob(path.join(content_path,"note","*.md")):
@@ -66,7 +68,7 @@ try:
 
     logFile+="\n## Places to get me: \n=> https://nih.ar Website\n=> mailto:hi@nihars.com Email nihar (hi@nihars.com)\n"
     logFile+="=> https://codeberg.org/niharokz My Git\n=> https://fosstodon.org/@nihar Mastodon\n=> https://nih.ar/rss.xml RSS articles"
-    logFile+="=> https://nih.ar/public-key.txt pgpkey"
+    logFile+="\n=> https://nih.ar/public-key.txt pgpkey"
 
     with open(path.join("gem","index.gmi"),'w') as output_file:
         output_file.write(logFile)

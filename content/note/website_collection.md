@@ -1,21 +1,21 @@
 ---
-title: "Websites I Built Years Ago"
-subtitle: "Screenshots of websites and blogs I designed in my early web years, from conference sites to small business pages."
+title: "Websites I Built Years Ago: A Look Back at My Early Web Work"
+subtitle: "Screenshots of websites and blogs I designed in my early web years, from conference and student summit sites to small business pages and old Blogspot blogs."
+tags: []
 date: 2017-01-26
-tags: [note,general]
 ---
 
 Not being a front-end developer, I might be a fish out of water here. Nevertheless, let me take you on a trip down memory lane with some relics from my past web endeavors.
 
-![Indian Peace Summit 2016](/website_collection/ipsmun.jpg)  
-![Dream Agritech Pvt. Ltd.](/website_collection/dreamagri.jpg)  
-![AbhiYantriki](/website_collection/abhiyantriki.jpg)  
-![PMUN](/website_collection/pmun.jpg)  
+![Indian Peace Summit 2016](/website_collection/ipsmun.webp)  
+![Dream Agritech Pvt. Ltd.](/website_collection/dreamagri.webp)  
+![AbhiYantriki](/website_collection/abhiyantriki.webp)  
+![PMUN](/website_collection/pmun.webp)  
 
-![Global Peace Conference 2015](/website_collection/gpmun.jpg)  
-![Innovizion](/website_collection/innovizion.jpg)  
-![The Khordha Conference](/website_collection/khordhamun.jpg)  
-![Wapsite](/website_collection/wapaviator.jpg)  
+![Global Peace Conference 2015](/website_collection/gpmun.webp)  
+![Innovizion](/website_collection/innovizion.webp)  
+![The Khordha Conference](/website_collection/khordhamun.webp)  
+![Wapsite](/website_collection/wapaviator.webp)  
 
 Ah, if only I had known about Git back then! Unfortunately, the source code for all these projects was lost when the hosting expired. A valuable lesson learned: always keep backups.
 

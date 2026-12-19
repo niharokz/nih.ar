@@ -1,8 +1,9 @@
 ---
-title: "nimory: My Internet at Home"
+title: "nimory: How I Run My Own Internet at Home"
 subtitle: "How I run files, photos, notes, finance and a self-hosted AI on one home server with Go apps, Docker, Caddy and a Cloudflare Tunnel."
+tags: [home, homelab, self-hosting]
 date: 2026-06-06
-tags: [home,note,generic]
+toc: true
 ---
 
 [nimory](https://home.nihars.com) is a single machine running everything I need — files, photos, notes, scheduling, finance, and a self-hosted AI persona.

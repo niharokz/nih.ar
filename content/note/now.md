@@ -1,17 +1,17 @@
 ---
-title : "What I'm Doing Now"
-subtitle : "What Nihar Samantaray is focused on right now: half marathon training, work at Aziro, and the apps running on his homelab."
-tags: [note,general]
-date : 2026-12-19
+title: "What I'm Doing Now: December 2026"
+subtitle: "What Nihar Samantaray is focused on right now: half marathon training, work at Aziro, and the apps he builds and runs on his own homelab server."
+tags: []
+date: 2026-12-19
 ---
 
 ## December 2026
 
-- **Running** — training for my first half marathon, with one 5K and one 10K race every month along the way.
-- **Work** — Technical Lead at [Aziro](https://www.aziro.com), working remotely on core banking.
-- **Building** — a small family of self-hosted apps on [NIMORY](https://home.nihars.com): [Arthik](https://arthik.nihars.com) for money, Kshan for home-screen widgets, Median for media and MnemoTXT for notes.
-- **Tidying** — moving years of photos into Immich on nimory and clearing out duplicates.
-- **Writing** — turning all of the above into notes here.
+- **Running:** Training for my first half marathon, with one 5K and one 10K race every month along the way.
+- **Work:** Technical Lead at [Aziro](https://www.aziro.com), working remotely on core banking.
+- **Building:** A small family of self-hosted apps on [NIMORY](https://home.nihars.com): [Arthik](https://arthik.nihars.com) for money, Kshan for home-screen widgets, Median for media and MnemoTXT for notes.
+- **Tidying:** Moving years of photos into Immich on nimory and clearing out duplicates.
+- **Writing:** Turning all of the above into notes here.
 
 ## Always on
 

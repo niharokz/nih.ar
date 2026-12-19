@@ -1,8 +1,8 @@
 ---
-title : "Nihar Samantaray – Resume"
-subtitle : "Resume of Nihar Samantaray, Finacle techno-functional lead with nearly 10 years in banking software. Download as PDF, Markdown or Word."
-tags: [general]
-date : 2026-12-19
+title: "Resume: Nihar Samantaray, Finacle Techno-Functional Lead"
+subtitle: "Resume of Nihar Samantaray, Finacle techno-functional lead with nearly 10 years in banking software. Download as PDF, Markdown or Word."
+tags: []
+date: 2026-12-19
 ---
 
 **Finacle Techno-Functional Lead** with nearly 10 years of experience delivering scalable banking solutions across India, Africa and the Middle East. Expertise in retail loans, system design, DevOps practices and performance optimisation. Experienced in leading teams, architecting solutions and improving system reliability in production.

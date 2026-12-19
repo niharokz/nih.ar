@@ -1,13 +1,31 @@
 image: python:3.13
 
-before_script:
-  - pip install rynz
+stages:
+  - build
+  - notify
 
+before_script:
+  - pip install --quiet rynz rcssmin
+
+# build the site, check links, minify the stylesheet
 pages:
+  stage: build
   script:
     - rynz build --check
+    - python -c "import pathlib, rcssmin; p = pathlib.Path('public/nss.css'); p.write_text(rcssmin.cssmin(p.read_text()))"
   artifacts:
     paths:
       - public
+  rules:
+    - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
+
+# ping IndexNow once GitLab Pages has had time to publish
+indexnow:
+  stage: notify
+  needs: [pages]
+  before_script: []
+  script:
+    - sleep 90
+    - python ci/indexnow.py
   rules:
     - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH

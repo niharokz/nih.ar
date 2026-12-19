@@ -1,8 +1,9 @@
 ---
-title : "An Automated Server Setup Script"
-subtitle : "One script that sets up a fresh Linux server with zsh, Neovim, git, nginx, certbot and Python, ready to use in minutes."
-tags: [note,home]
-date : 2024-01-26
+title: "An Automated Setup Script for a Fresh Linux Server"
+subtitle: "One script that sets up a fresh Linux server with zsh, Neovim, git, nginx, certbot and Python, so a new machine is ready to use in minutes, not hours."
+tags: [home, linux, self-hosting, shell]
+date: 2024-01-26
+toc: true
 ---
 
 Are you tired of spending hours configuring a new server every time you spin one up? Do you wish there was a quicker, more efficient way to get your server up and running with all the necessary software and configurations? Look no further! In this post, we'll walk you through the creation and utilization of an automated server setup script that will save you time and effort.

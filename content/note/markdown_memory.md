@@ -1,11 +1,12 @@
 ---
-title : "Markdown is My AI's Memory"
-subtitle : "Why my self-hosted AI remembers things using plain markdown files in an Obsidian vault, and not a vector database."
-tags: [note,home]
-date : 2026-10-24
+title: "Markdown Is My AI's Memory: Plain Files, No Vector Database"
+subtitle: "Why the self-hosted AI on my homelab remembers things through plain Markdown files in an Obsidian vault instead of a vector database, and how it works."
+tags: [home, ai, homelab]
+date: 2026-10-24
+toc: true
 ---
 
-Everything on [nimory](https://nih.ar/homelab_nimory) lives in plain files. Events, subscriptions, inventory, birthdays, notes, finance. One Obsidian vault, synced with Syncthing, opened by hand whenever I want.
+Everything on [nimory](/homelab_nimory) lives in plain files. Events, subscriptions, inventory, birthdays, notes, finance. One Obsidian vault, synced with Syncthing, opened by hand whenever I want.
 
 At some point I noticed something. My AI (Omnimo, the Telegram bot) reads the same files I do. And when I tell it something new, it writes it back to the same files.
 
