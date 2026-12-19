@@ -21,6 +21,7 @@ pages:
   script:
     - pip install --quiet "rynz[images]>=2.1.1,<2.2"
     - rynz build --check
+    - cp public/tags.html public/tags/index.html
   artifacts:
     paths:
       - public

@@ -6,15 +6,15 @@ tags: []
 
 Not being a front-end developer, I might be a fish out of water here. Nevertheless, let me take you on a trip down memory lane with some relics from my past web endeavors.
 
-![Indian Peace Summit 2016](/website_collection/ipsmun.webp)  
-![Dream Agritech Pvt. Ltd.](/website_collection/dreamagri.webp)  
-![AbhiYantriki](/website_collection/abhiyantriki.webp)  
-![PMUN](/website_collection/pmun.webp)  
+![Indian Peace Summit 2016](/assets/website_collection/ipsmun.webp)  
+![Dream Agritech Pvt. Ltd.](/assets/website_collection/dreamagri.webp)  
+![AbhiYantriki](/assets/website_collection/abhiyantriki.webp)  
+![PMUN](/assets/website_collection/pmun.webp)  
 
-![Global Peace Conference 2015](/website_collection/gpmun.webp)  
-![Innovizion](/website_collection/innovizion.webp)  
-![The Khordha Conference](/website_collection/khordhamun.webp)  
-![Wapsite](/website_collection/wapaviator.webp)  
+![Global Peace Conference 2015](/assets/website_collection/gpmun.webp)  
+![Innovizion](/assets/website_collection/innovizion.webp)  
+![The Khordha Conference](/assets/website_collection/khordhamun.webp)  
+![Wapsite](/assets/website_collection/wapaviator.webp)  
 
 Ah, if only I had known about Git back then! Unfortunately, the source code for all these projects was lost when the hosting expired. A valuable lesson learned: always keep backups.
 
