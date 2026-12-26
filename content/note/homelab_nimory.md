@@ -4,18 +4,18 @@ description: "How I run files, photos, notes, finance and a self-hosted AI on on
 type: post
 tags: [homelab, self-hosting]
 created: 2026-06-06
-updated: 2026-06-06
+updated: 2026-12-26
 toc: true
 ---
 
 [nimory](https://home.nihars.com) is a single machine running everything I need — files, photos, notes, scheduling, finance, and a self-hosted AI persona.
 No subscriptions. No third-party dependency for the things that matter.
 
-This is a write-up of how it's built and how it works. It's had a full rewrite since the last version of this post — every custom app is now a small Go binary instead of Python, and two of them replaced three older ones.
+This is a write-up of how it's built and how it works. Since the last version of this post it got a new front door, [Bezel](/bezel), a health app of its own, and a way to put new versions live with one tap in Telegram.
 
 <picture>
   <source srcset="/assets/nimory_arch_dark.webp" media="(prefers-color-scheme: dark)">
-  <img src="/assets/nimory_arch_light.webp" alt="nimory architecture">
+  <img src="/assets/nimory_arch_light.webp" alt="Three ways in: a Cloudflare tunnel, AdGuard at home and Tailscale for SSH. Caddy is the one front door to the apps, and the apps share a vault of plain files.">
 </picture>
 
 ---
@@ -105,12 +105,11 @@ Security headers:
 
 * photos.nihars.com → Immich
 * sync.nihars.com → Syncthing
-* home.nihars.com → Dashboard
-* notes.nihars.com → Samanote
-* postgres.nihars.com → Adminer (Postgres admin)
+* home.nihars.com → [Bezel](/bezel)
+* notes.nihars.com → MnemoTXT
 * data.nihars.com → Natlas
-* arthik.nihars.com → arthik (`/` is a public about page, `/app` is the finance PWA)
-* health.nihars.com → static health site (generated nightly)
+* arthik.nihars.com → arthik (a public about page and a demo)
+* health.nihars.com → Kinetiq (runs and health)
 
 Nextcloud is gone — I never used it day-to-day, so a cloud.nihars.com file explorer wasn't replaced with anything. One less thing to maintain.
 
@@ -129,7 +128,6 @@ Each service runs in isolation and communicates over a shared internal network.
 * Network: `homelab`
 * Communication via container names
 * No external exposure unless routed by Caddy
-* 15 containers total (down from 19 before this rewrite)
 
 ### Edge + Networking
 
@@ -140,7 +138,6 @@ Each service runs in isolation and communicates over a shared internal network.
 ### Infrastructure
 
 * postgres (pgvector) → database — now used only by Immich
-* postgresweb → Postgres admin UI (Adminer)
 
 ### Files + Sync
 
@@ -148,7 +145,7 @@ Each service runs in isolation and communicates over a shared internal network.
 
 ### Photos (Immich v3)
 
-* immich-server → API, web UI, **and** background jobs — the old separate worker container is gone, merged into one process in v3
+* immich-server → API, web UI and background jobs — the old separate worker container is gone, merged into one process in v3
 * immich-machine-learning → face detection, smart search
 * immich-redis → now Valkey, not Redis, and kept on its own isolated internal network so nothing else on the homelab network can reach it — disposable by design, no persistence
 * Photos get real hardware video transcoding now, via the box's integrated GPU (Intel QuickSync, `/dev/dri` passthrough)
@@ -159,39 +156,59 @@ Each service runs in isolation and communicates over a shared internal network.
 
 ### Custom apps (all Go, all single static binaries)
 
+* bezel → the start page: server, links and what each app does
 * natlas → personal data manager (events, subscriptions, inventory, health, birthdays)
 * kronos → nightly automation and scheduling
 * omnimo → the AI persona + the only thing that talks to Telegram
-* arthik → personal finance, double-entry
-* samanote → notes (file-based)
-* dashboard → system homepage
+* mnemostxt → notes (file-based)
+* kinetiq → runs from Strava, health data from the phone
+* trove → share folder, downloads and my own phone apps
+* arthik → personal finance, double-entry, today only as a demo
 
 ---
 
-## The Five Custom Apps 🧩
+## The Custom Apps 🧩
 
-Previous write-ups covered three home-built apps. There are five now, and all of them got rewritten from Python to Go this year — smaller images, faster rebuilds, no dependency trees to manage. Everything else on this machine — Caddy, Immich, Syncthing — is infrastructure in service of these:
+All of them are Go: small images, fast rebuilds, no dependency trees to manage. Everything else on this machine — Caddy, Immich, Syncthing — is infrastructure in service of these:
+
+**[Bezel](/bezel)** is the start page, and the newest one. It replaced the old dashboard: not a grid of tiles but a dial you turn, like the bezel of a watch. The server is one stop on it, every link is another, and on the back it shows which app reads and writes which data. It's open source.
 
 **Natlas** is the web UI for the flat-file vault — events, subscriptions, inventory, health, birthdays. The thing I like most about the rewrite: plugins are now pure YAML files, not Python modules. A new kind of data is a config file, not code.
 
-**Kronos** replaces the old Taskmaster — same nightly pipeline (archive rollover, inbox cleanup, subscriptions, event lifecycle, birthday sync, health site regeneration, daily briefing), same one-container-one-scheduler design, but it no longer talks to Telegram directly. More on that below.
+**Kronos** replaces the old Taskmaster — same nightly pipeline (archive rollover, inbox cleanup, subscriptions, event lifecycle, birthday sync, daily briefing, an encrypted backup of all settings), same one-container-one-scheduler design, but it no longer talks to Telegram directly. More on that below.
 
-**Omnimo** replaces the old Telegram bot and chat backend, combined into one binary. It's the AI persona — reachable as a Telegram bot I talk to directly — and it picked up a download manager (`/download` a link, video, or torrent straight into my share folder) along the way. Backed by a local Ollama model, with a paid API as an online fallback when I want it.
+**Omnimo** replaces the old Telegram bot and chat backend, combined into one binary. It's the AI persona — reachable as a Telegram bot I talk to directly — and it picked up a download manager (`/download` a link, video, or torrent straight into my share folder) along the way. For most questions it asks a paid API first and falls back to a local Ollama model. Notes, money and places never leave the house: those only go to the local one.
 
-**arthik** is new: a from-scratch double-entry personal finance app, PWA, works offline. It replaces an older CSV-based version of itself and its old demo site, which is now just a read-only demo login instead of a separate container.
+**MnemoTXT** is the notes app, called samanote in the last version of this post — a markdown editor with live preview, directly over the same vault, no database or index underneath it. It also exists for the desktop and the phone.
 
-**samanote** is the notes webapp, also rewritten — markdown editor with live preview, directly over the same vault, no database or index underneath it.
+**Kinetiq** replaced the static health site. It takes runs from Strava and sleep, steps and heart data from my phone, and keeps all of it in one Markdown file. It's the only app that reads Health Connect; Natlas shows the same file.
 
-All five still read and write plain YAML/Markdown/CSV files in the same Obsidian vault — no database, no API layer between most of them. That part hasn't changed and isn't going to: I can open any of these files by hand and understand exactly what's in it.
+**Trove** is the share folder with a face: files, links that expire, downloads, and the place where my own Android apps come from.
+
+**arthik**, the double-entry finance app, still runs, but only as a demo. I stopped using it for my own money.
+
+They read and write plain YAML and Markdown files in the same Obsidian vault — no database, no API layer between most of them. That part hasn't changed and isn't going to: I can open any of these files by hand and understand exactly what's in it.
 
 ### How three of them talk to each other without a database
 
 This is the part I actually find interesting enough to write about. Natlas, Kronos, and Omnimo all touch the same vault, and two small conventions are what let them cooperate without stepping on each other:
 
 * **The outbox.** Only Omnimo is allowed to send a Telegram message. Kronos doesn't have a bot token anymore — when it needs to notify me about something, it drops a small JSON file into a shared `outbox/` folder instead. Omnimo polls that folder every few seconds and delivers whatever it finds. If Omnimo's down, Kronos keeps running — the message just waits.
-* **A locked shared file.** One file in the vault, `event.md`, gets written by all three apps constantly enough that I gave it a real file lock. Every write grabs a short lock first; if it's busy, the write politely waits instead of corrupting the file. Everything else in the vault still has no lock at all — that's an accepted trade-off, not an oversight.
+* **Write aside, then rename.** A file in the vault is never changed in place. The app writes a new file next to it and renames it over the old one, so nobody ever reads half a file. Two apps writing the same file in the same second could still cost one of the two changes — for one person's data that's an accepted trade-off, not an oversight.
 
-arthik and samanote stay deliberately outside both of these — they don't need to notify me yet, so they don't carry the complexity of hooking into them.
+---
+
+## New Versions by a Tap 🚀
+
+I got tired of deploying by hand, so there's a small tool for that, Relay. It isn't public, but the idea is simple:
+
+    commit → tests in a closed container → message in Telegram → I tap Deploy
+      → copy of the data → build → start → health check → live
+
+* Nothing goes live that hasn't passed its tests, and nothing without my tap
+* If the new version doesn't answer, the old one comes back by itself
+* The bot can't deploy anything on its own. It can only pass on my answer to a question that Relay asked, with a code that works once
+* If a version decides what runs on the server — a Dockerfile, a compose file — it asks a second time
 
 ---
 
@@ -217,13 +234,13 @@ All persistent data lives on host:
 
 ## Automation ⚙️
 
-Kronos runs its own scheduler inside one container, against a job list, and works through the same nightly pipeline as before:
+Kronos runs its own scheduler inside one container, against a job list, and works through the same nightly pipeline:
 
     archive rollover → inbox cleanup → subscriptions → event lifecycle
-      → birthday sync (weekly) → event updates → regenerate health site
+      → birthday sync (weekly) → event updates
       → build daily briefing → hand it to Omnimo → Telegram
 
-One real improvement worth a mention: date math around month-end now holds correctly for recurring things that fall on the 31st — it used to drift down to the 28th over a couple of months, it doesn't anymore.
+Later in the night it packs settings and keys into one encrypted file, and keeps the last thirty days.
 
 ---
 
@@ -233,13 +250,13 @@ One real improvement worth a mention: date math around month-end now holds corre
 * No public SSH — Tailscale only
 * Internal-only databases, and Postgres now has exactly one consumer (Immich) instead of several
 * Immich's job queue is isolated on its own internal network, unreachable from anything else
-* `no-new-privileges` enabled on hardened containers; arthik also runs with a read-only root filesystem
+* `no-new-privileges` enabled on hardened containers; most of my own apps also run with a read-only root filesystem
 * All access via Caddy
 * Secrets only in `.env` files — never in compose files or app config
 
-One deliberate exception, unchanged from before: the dashboard has read-only access to the host filesystem and the Docker socket, which is how it shows live container and system stats. It's the one container with that level of visibility, kept that way on purpose.
+The old dashboard had one deliberate exception: read access to the host and to the Docker socket. Bezel doesn't need it. Relay writes a small file with what runs and in which version, and Bezel reads only that. It sits on a network of its own without a way out.
 
-A new, narrow one: Immich's photo server now has passthrough access to the GPU device for hardware video transcoding. Worth a mental note, not a concern — QuickSync transcoding itself doesn't need broad privileges.
+One narrow exception is left: Immich's photo server has access to the GPU device for hardware video transcoding.
 
 Attack surface is otherwise intentionally minimal.
 
@@ -247,11 +264,10 @@ Attack surface is otherwise intentionally minimal.
 
 ## Not Done Yet 🚧
 
-* Alerting system — Kronos can tell me its *own* jobs failed, but nothing watches overall container health, disk space, or backup success and pages me proactively
 * Restore documentation — still just "I know how this works," not written down anywhere
-* Backup retention policy — backups happen, retention isn't formally decided
-* Finance app tied into the rest of the vault — arthik can't yet push me a Telegram notice through Omnimo, or read upcoming bills out of my subscriptions list
-* Vector search over the vault — Postgres has had `pgvector` installed and unused for a while now; it's time to either build something against it or stop pretending I will
+* A yearly test of the backup, on another computer
+* Fewer secrets per app — a few containers still see more settings than they need
+* Vector search over the vault — Postgres has had `pgvector` installed for a while now, and only Immich uses it
 
 ---
 

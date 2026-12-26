@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 - 2026-12-26
+
+The post about nimory is up to date: Bezel, Kinetiq, new versions by a tap, and a new picture of how it all fits.
+
 ## 1.0.0 - 2026-12-26
 
 Bezel gets its own page at /bezel, with pictures and a short film, and the front page shows more projects.
