@@ -649,6 +649,10 @@ body > main > ul:not(:last-of-type) > li:nth-child(3) { animation-delay: 0.42s; 
 body > main > ul:not(:last-of-type) > li:nth-child(4) { animation-delay: 0.48s; }
 body > main > ul:not(:last-of-type) > li:nth-child(5) { animation-delay: 0.54s; }
 body > main > ul:not(:last-of-type) > li:nth-child(6) { animation-delay: 0.60s; }
+body > main > ul:not(:last-of-type) > li:nth-child(7) { animation-delay: 0.66s; }
+body > main > ul:not(:last-of-type) > li:nth-child(8) { animation-delay: 0.72s; }
+body > main > ul:not(:last-of-type) > li:nth-child(9) { animation-delay: 0.78s; }
+body > main > ul:not(:last-of-type) > li:nth-child(10) { animation-delay: 0.84s; }
 /* light sweep on hover */
 body > main > ul:not(:last-of-type) > li::before {
   content: "";
@@ -661,7 +665,7 @@ body > main > ul:not(:last-of-type) > li::before {
 }
 /* item number */
 body > main > ul:not(:last-of-type) > li::after {
-  content: "0" counter(p);
+  content: counter(p, decimal-leading-zero);
   position: absolute;
   right: 1rem;
   top: 50%;
@@ -804,15 +808,15 @@ body:has(> main) > footer { animation: fadein 1s .9s both; }
   body > main > h2:last-of-type { grid-area: nh; }
   body > main > h2:last-of-type::after { order: -1; background: linear-gradient(270deg, var(--line), transparent); }
   body > main > h2:last-of-type { flex-direction: row; }
-  /* projects: six equal cards filling the column height */
+  /* projects: ten equal cards filling the column height */
   body > main > ul:not(:last-of-type) {
     grid-area: pl;
     grid-template-columns: 1fr;
-    grid-template-rows: repeat(6, minmax(0, 1fr)) auto;
+    grid-template-rows: repeat(10, minmax(0, 1fr)) auto;
     gap: .5rem;
     min-height: 0;
   }
-  body > main > ul:not(:last-of-type) > li { padding-block: .4rem; }
+  body > main > ul:not(:last-of-type) > li { padding-block: .4rem; white-space: nowrap; text-overflow: ellipsis; }
   /* notes: fill the same height, scroll if they ever don't fit */
   body > main > ul:last-of-type {
     grid-area: nl;
@@ -893,4 +897,5 @@ pre code mark { background: color-mix(in srgb, var(--hot) 28%, transparent); }
 article aside { margin: 0 0 1.2em; padding: .85rem 1.1rem; border: 1px solid var(--line); border-left: 3px solid var(--acc); border-radius: var(--r); background: var(--bg2); }
 article aside > strong:first-child { display: block; margin-bottom: .3rem; font: 600 .75rem var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--ink); }
 figure { margin: 0 0 1.2em; }
+video { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--r); background: var(--bg2); }
 figcaption { margin-top: .5rem; text-align: center; font: .78rem var(--mono); color: var(--mute); }

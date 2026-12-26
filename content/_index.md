@@ -4,12 +4,16 @@ This site is my small internet home. Here you'll find notes about my tech intere
 
 ## # project
 
+- [Bezel](/bezel): Homelab dashboard on a dial.
+- [Kronos](https://gitlab.com/niharokz/kronos): Scheduler for daily jobs.
+- [Omnimo](https://gitlab.com/niharokz/omnimo): Telegram bot and AI friend.
+- [Natlas](https://data.nihars.com): Personal data atlas.
+- [MnemoTXT](https://notes.nihars.com): Notepad on every device.
+- [Arthik](https://arthik.nihars.com): Ledger personal finance tracker.
 - [Rynz](https://pypi.org/project/rynz/): Simple static page generator.
 - [NSS](https://gitlab.com/niharokz/nss): Personal classless CSS framework.
-- [Arthik](https://arthik.nihars.com): Ledger personal finance tracker.
-- [Natlas](https://data.nihars.com): Personal data and inventory atlas.
-- [Narch](https://gitlab.com/niharokz/narch): DIY command-line tools and apps.
-- [Websites](/website_collection): Collection of website designs.
+- [Narch](https://gitlab.com/niharokz/narch): DIY command-line tools.
+- [Websites](/website_collection): Old website designs.
 - [All projects →](/projects)
 
 ## # note

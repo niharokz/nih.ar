@@ -60,6 +60,7 @@ llms:
   - now
   - uses
   - projects
+  - bezel
   - link
   - colophon
   - resume
