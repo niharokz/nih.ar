@@ -11,7 +11,7 @@ The hardware and software I use every day, at work and at home. It changes now a
 * **Laptop** — Lenovo IdeaPad 5, dual-booting Debian with dwm and Windows 11.
 * **Phone** — Poco X8 Pro Max on Android 16, running my own apps.
 * **Watch** — Samsung Galaxy Watch 4.
-* **Server** — Dell OptiPlex 7060 Micro running Debian: [nimory](/homelab_nimory), my homelab.
+* **Server** — Dell OptiPlex 7060 Micro running Debian: [nimory](/nimory), my homelab.
 
 ## Laptop
 
@@ -25,9 +25,9 @@ The hardware and software I use every day, at work and at home. It changes now a
 ## Phone
 
 * **Home screen** — Kshan, my own widget app.
-* **Money** — [Arthik](https://arthik.nihars.com), my double-entry finance app.
 * **Notes** — MnemoTXT and Obsidian, on the same synced vault.
 * **Media** — Median, my all-in-one media player.
+* **Health** — Kinetiq, my app for runs, sleep and steps.
 * **Browser** — Microsoft Edge.
 
 ## Homelab
@@ -37,7 +37,7 @@ The hardware and software I use every day, at work and at home. It changes now a
 * **DNS** — AdGuard Home.
 * **Photos** — Immich.
 * **Sync** — Syncthing, for notes and files across laptop and phone.
-* **AI** — Ollama with local models, behind my own assistant, Nimo.
+* **AI** — Ollama with local models, behind my own assistant, Nimo. [How it all fits together](/nimory).
 
 ## Services
 

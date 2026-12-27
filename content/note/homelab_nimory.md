@@ -1,17 +1,17 @@
 ---
 title: "nimory: How I Run My Own Internet at Home"
-description: "How I run files, photos, notes, finance and a self-hosted AI on one home server with Go apps, Docker, Caddy and a Cloudflare Tunnel."
+description: "How I run files, photos, notes, health data and a self-hosted AI on one home server with Go apps, Docker, Caddy and a Cloudflare Tunnel."
 type: post
 tags: [homelab, self-hosting]
 created: 2026-06-06
-updated: 2026-12-26
+updated: 2026-12-27
 toc: true
 ---
 
-[nimory](https://home.nihars.com) is a single machine running everything I need — files, photos, notes, scheduling, finance, and a self-hosted AI persona.
+[nimory](https://home.nihars.com) is a single machine running everything I need — files, photos, notes, scheduling, health data, and a self-hosted AI persona.
 No subscriptions. No third-party dependency for the things that matter.
 
-This is a write-up of how it's built and how it works. Since the last version of this post it got a new front door, [Bezel](/bezel), a health app of its own, and a way to put new versions live with one tap in Telegram.
+This is the technical write-up of how it's built. If you'd rather have it without jargon, there is [a tour of nimory as a house](/nimory), with a four-minute film and a big picture.
 
 <picture>
   <source srcset="/assets/nimory_arch_dark.webp" media="(prefers-color-scheme: dark)">
@@ -31,16 +31,7 @@ A Dell OptiPlex 7060 Micro. Small form factor, low power, silent enough to ignor
 * RAM      : 16 GB
 * Storage  : 1.8 TB NVMe SSD
 
-Storage is partitioned with LVM:
-
-    nvme0n1
-    ├── nvme0n1p1   512M   /boot/efi
-    ├── nvme0n1p2   488M   /boot
-    └── nvme0n1p3   1.8T   LVM
-        ├── nimory--vg-root    →  /
-        └── nimory--vg-swap_1  →  swap
-
-It runs continuously with minimal intervention and low power usage.
+Storage is one LVM volume. It runs continuously with minimal intervention and low power usage.
 
 ---
 
@@ -58,11 +49,7 @@ No ports are exposed on the router. nimory establishes an outbound encrypted tun
 
 ### Admin (Tailscale)
 
-SSH is private via WireGuard mesh:
-
-```bash
-tailscale ssh nimory
-```
+I reach the server itself only over Tailscale, a private WireGuard mesh between my own devices.
 
 * Works from anywhere
 * No public SSH exposure
@@ -81,13 +68,12 @@ AdGuard resolves local domains:
 
 * Internet → apps via Cloudflare, SSH via Tailscale
 * LAN → apps via AdGuard, SSH via Tailscale
-* Physical → avoided
 
 ---
 
 ## Reverse Proxy 🧭
 
-All traffic passes through a single entry point: **Caddy** — the only container with published ports.
+All web traffic passes through a single entry point: **Caddy**. No app publishes a port of its own. The one other container that does is AdGuard, because it has to answer DNS at home.
 
 * Handles TLS termination
 * Routes based on domain
@@ -101,23 +87,9 @@ Security headers:
     X-XSS-Protection: 1; mode=block
     Referrer-Policy: strict-origin-when-cross-origin
 
-### Public Domains
+Each app has a public name under `nihars.com`, which comes in through the tunnel, and a local one under `.nimory`, which only works at home. The ones meant for visitors are [Bezel](https://home.nihars.com), the start page, and the public demo of [Arthik](https://arthik.nihars.com). Most of the others ask for a login first.
 
-* photos.nihars.com → Immich
-* sync.nihars.com → Syncthing
-* home.nihars.com → [Bezel](/bezel)
-* notes.nihars.com → MnemoTXT
-* data.nihars.com → Natlas
-* arthik.nihars.com → arthik (a public about page and a demo)
-* health.nihars.com → Kinetiq (runs and health)
-
-Nextcloud is gone — I never used it day-to-day, so a cloud.nihars.com file explorer wasn't replaced with anything. One less thing to maintain.
-
-### LAN Domains
-
-Local mirrors of everything above at `*.nimory`, plus:
-
-* dns.nimory → AdGuard admin UI (LAN-only, not published to the internet)
+Nextcloud is gone — I never used it day-to-day, so it wasn't replaced with anything. One less thing to maintain.
 
 ---
 
@@ -128,6 +100,8 @@ Each service runs in isolation and communicates over a shared internal network.
 * Network: `homelab`
 * Communication via container names
 * No external exposure unless routed by Caddy
+* Bezel has a network of its own that only Caddy shares, without a way out
+* Every container has a memory limit, small rotating logs and, where it makes sense, a health check. All compose files have the same shape, so I find my way in each of them
 
 ### Edge + Networking
 
@@ -143,16 +117,17 @@ Each service runs in isolation and communicates over a shared internal network.
 
 * syncthing → folder sync (notes, documents, music)
 
-### Photos (Immich v3)
+### Photos (Immich)
 
-* immich-server → API, web UI and background jobs — the old separate worker container is gone, merged into one process in v3
+* immich-server → API, web UI and background jobs — the old separate worker container is gone, merged into one process
 * immich-machine-learning → face detection, smart search
 * immich-redis → now Valkey, not Redis, and kept on its own isolated internal network so nothing else on the homelab network can reach it — disposable by design, no persistence
+* immich-albums → a helper that turns folders into albums
 * Photos get real hardware video transcoding now, via the box's integrated GPU (Intel QuickSync, `/dev/dri` passthrough)
 
 ### AI Runtime
 
-* ollama → local model runtime, one model loaded at a time, tiered fast/deep depending on the task
+* ollama → local model runtime: one model at a time, a small one for quick jobs and one of just under 5 GB for answers. At most half of the cores, a hard memory limit, and the model is unloaded after two minutes
 
 ### Custom apps (all Go, all single static binaries)
 
@@ -163,7 +138,8 @@ Each service runs in isolation and communicates over a shared internal network.
 * mnemostxt → notes (file-based)
 * kinetiq → runs from Strava, health data from the phone
 * trove → share folder, downloads and my own phone apps
-* arthik → personal finance, double-entry, today only as a demo
+* arthik → personal finance, double-entry, here as a public demo
+* relay → tests, builds and deploys all of the above; the only one that is not Go but a set of shell scripts
 
 ---
 
@@ -175,9 +151,9 @@ All of them are Go: small images, fast rebuilds, no dependency trees to manage. 
 
 **Natlas** is the web UI for the flat-file vault — events, subscriptions, inventory, health, birthdays. The thing I like most about the rewrite: plugins are now pure YAML files, not Python modules. A new kind of data is a config file, not code.
 
-**Kronos** replaces the old Taskmaster — same nightly pipeline (archive rollover, inbox cleanup, subscriptions, event lifecycle, birthday sync, daily briefing, an encrypted backup of all settings), same one-container-one-scheduler design, but it no longer talks to Telegram directly. More on that below.
+**Kronos** replaces the old Taskmaster — same nightly pipeline (archive rollover, inbox cleanup, subscriptions, event lifecycle, calendar sync, daily briefing, encrypted backups), same one-container-one-scheduler design, but it no longer talks to Telegram directly. More on that below.
 
-**Omnimo** replaces the old Telegram bot and chat backend, combined into one binary. It's the AI persona — reachable as a Telegram bot I talk to directly — and it picked up a download manager (`/download` a link, video, or torrent straight into my share folder) along the way. For most questions it asks a paid API first and falls back to a local Ollama model. Notes, money and places never leave the house: those only go to the local one.
+**Omnimo** replaces the old Telegram bot and chat backend, combined into one binary. It's the AI persona — reachable as a Telegram bot I talk to directly — and it picked up a download manager (`/download` a link, video, or torrent straight into my share folder) along the way. Plain code first finds the matching events and notes. Then fixed rules decide: a question that touches notes, money, passwords or my address only goes to the local Ollama model. Everything else goes to DeepSeek first, with a small monthly budget, and falls back to Ollama.
 
 **MnemoTXT** is the notes app, called samanote in the last version of this post — a markdown editor with live preview, directly over the same vault, no database or index underneath it. It also exists for the desktop and the phone.
 
@@ -185,7 +161,7 @@ All of them are Go: small images, fast rebuilds, no dependency trees to manage. 
 
 **Trove** is the share folder with a face: files, links that expire, downloads, and the place where my own Android apps come from.
 
-**arthik**, the double-entry finance app, still runs, but only as a demo. I stopped using it for my own money.
+**Arthik**, the double-entry finance app, runs as a public demo. I don't use it myself.
 
 They read and write plain YAML and Markdown files in the same Obsidian vault — no database, no API layer between most of them. That part hasn't changed and isn't going to: I can open any of these files by hand and understand exactly what's in it.
 
@@ -200,7 +176,7 @@ This is the part I actually find interesting enough to write about. Natlas, Kron
 
 ## New Versions by a Tap 🚀
 
-I got tired of deploying by hand, so there's a small tool for that, Relay. It isn't public, but the idea is simple:
+I got tired of deploying by hand, so there's a small tool for that, Relay. It isn't public, but the idea is simple. The code itself I write together with an AI, which works in a container that sees only the source code: no data, no secrets, no way to deploy.
 
     commit → tests in a closed container → message in Telegram → I tap Deploy
       → copy of the data → build → start → health check → live
@@ -214,21 +190,13 @@ I got tired of deploying by hand, so there's a small tool for that, Relay. It is
 
 ## Storage 💾
 
-All persistent data lives on host:
+All data lives on the host, outside the containers, in two places: one folder for the settings of each app, one for the data.
 
-    /home/datar/
-    ├── data/
-    │   ├── notes/       ← the vault: events, subscriptions, health, inventory, birthdays, outbox, finance
-    │   ├── documents/   ← Syncthing
-    │   ├── music/       ← Syncthing
-    │   ├── photos/      ← manual, selected subset only (not Syncthing)
-    │   ├── share/       ← Samba, LAN only
-    │   ├── backups/
-    │   └── workspace/
-    └── docker/
-
-* Containers mount host paths
-* Rebuilds don't affect data
+* **The vault** — events, notes, subscriptions, health, inventory and the outbox, all as text files
+* **Documents, music, photos** — ordinary folders
+* Containers mount only the folders they need, so a rebuild never touches data
+* Syncthing keeps the vault, documents and music the same on laptop and phone
+* The settings of the containers are in Git, too. Secrets are not
 
 ---
 
@@ -237,37 +205,42 @@ All persistent data lives on host:
 Kronos runs its own scheduler inside one container, against a job list, and works through the same nightly pipeline:
 
     archive rollover → inbox cleanup → subscriptions → event lifecycle
-      → birthday sync (weekly) → event updates
-      → build daily briefing → hand it to Omnimo → Telegram
+      → calendar sync → daily agenda → encrypted backup
+      → morning briefing → hand it to Omnimo → Telegram
 
-Later in the night it packs settings and keys into one encrypted file, and keeps the last thirty days.
+A backup only counts when Kronos could open it again. By day a few small monitors run, for example for the price of gold and of domains.
 
 ---
 
 ## Security Model 🔐
 
 * No open router ports
-* No public SSH — Tailscale only
+* No public SSH, the server is managed over Tailscale
 * Internal-only databases, and Postgres now has exactly one consumer (Immich) instead of several
 * Immich's job queue is isolated on its own internal network, unreachable from anything else
 * `no-new-privileges` enabled on hardened containers; most of my own apps also run with a read-only root filesystem
-* All access via Caddy
-* Secrets only in `.env` files — never in compose files or app config
+* All web access via Caddy
+* Secrets never in Git, compose files or app config, and each app gets only the ones it needs
 
 The old dashboard had one deliberate exception: read access to the host and to the Docker socket. Bezel doesn't need it. Relay writes a small file with what runs and in which version, and Bezel reads only that. It sits on a network of its own without a way out.
 
-One narrow exception is left: Immich's photo server has access to the GPU device for hardware video transcoding.
-
-Attack surface is otherwise intentionally minimal.
+Immich's photo server gets the GPU device, for hardware video transcoding, and nothing else of the host's hardware.
 
 ---
 
-## Not Done Yet 🚧
+## The Host Itself 🧰
 
-* Restore documentation — still just "I know how this works," not written down anywhere
-* A yearly test of the backup, on another computer
-* Fewer secrets per app — a few containers still see more settings than they need
-* Vector search over the vault — Postgres has had `pgvector` installed for a while now, and only Immich uses it
+Little is installed on Debian besides Docker and Tailscale: zsh, Neovim, Git, tmux and a few helpers. Two public repositories make it feel like home:
+
+* [narch](https://gitlab.com/niharokz/narch) — my small command line tools. Its `server_setup` turns a fresh Debian into a server with my user, shell, Docker and login only by key, and has a dry run
+* [dotfiles](https://gitlab.com/niharokz/dotfile) — zsh, Neovim, a prompt with Git details, and an `rm` that moves files away instead of deleting them
+
+---
+
+## Next 🚧
+
+* Quiet night work for the local model, like tagging notes and a review on Sunday
+* Search by meaning over the vault, not only by words
 
 ---
 

@@ -60,6 +60,7 @@ llms:
   - now
   - uses
   - projects
+  - nimory
   - bezel
   - link
   - colophon
