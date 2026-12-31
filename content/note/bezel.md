@@ -8,13 +8,27 @@ toc: true
 Bezel is the start page of [nimory](/homelab_nimory), my home server. It is not another grid of tiles but a dial, like the bezel of a watch: whatever sits under the needle shows in the middle.
 
 <figure>
-<video controls preload="none" playsinline width="1920" height="1080" poster="/assets/bezel/poster.webp" src="/assets/bezel/bezel-demo.mp4"><a href="/assets/bezel/bezel-demo.mp4">Watch the film (1.3 MB)</a></video>
-<figcaption>24 seconds, no sound, 1.3 MB. It loads only when you press play. Everything in it is made up.</figcaption>
+<a href="https://www.youtube.com/watch?v=gG2VS6DONjU"><img src="/assets/bezel/guide.webp" alt="Watch the guide on YouTube: a drawn watchmaker robot beside Bezel's dial in a gold ring, with a play sign" width="1280" height="720"></a>
+<figcaption><a href="https://www.youtube.com/watch?v=gG2VS6DONjU">Watch the complete guide on YouTube</a>, 9 minutes, with a voice and captions. This page loads nothing from YouTube until you click. The voice is made by a computer, and the server in it is made up.</figcaption>
 </figure>
+
+The guide goes from nothing to a dial of your own. Straight to a part:
+
+* [1:50 Install it with Docker](https://www.youtube.com/watch?v=gG2VS6DONjU&t=110s)
+* [2:56 Install it without Docker](https://www.youtube.com/watch?v=gG2VS6DONjU&t=176s)
+* [3:31 How to use it](https://www.youtube.com/watch?v=gG2VS6DONjU&t=211s)
+* [4:35 Make it yours](https://www.youtube.com/watch?v=gG2VS6DONjU&t=275s)
+* [6:40 Keep it safe](https://www.youtube.com/watch?v=gG2VS6DONjU&t=400s)
+* [7:19 Make it do more](https://www.youtube.com/watch?v=gG2VS6DONjU&t=439s)
 
 ## Turn it
 
 Turn the dial with a click, the scroll wheel, a drag, a swipe or the arrow keys. The server itself is one stop: memory, disk, load, uptime and temperature. Every link is another, with a live check of whether it is up and how fast it answers.
+
+<figure>
+<video controls preload="none" playsinline width="1920" height="1080" poster="/assets/bezel/poster.webp" src="/assets/bezel/bezel-demo.mp4"><a href="/assets/bezel/bezel-demo.mp4">Watch the film (1.3 MB)</a></video>
+<figcaption>24 seconds, no sound, 1.3 MB. It loads only when you press play. Everything in it is made up.</figcaption>
+</figure>
 
 <img src="/assets/bezel/dial-link.webp" alt="Bezel's dial: links around the ring, the chosen one in the middle with its response time" width="1200" height="750" loading="lazy">
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.3 - 2026-12-31
+
+The Bezel page opens with the complete guide on YouTube, nine minutes long, with links straight to six of its chapters.
+
+- The page shows only a picture with links, so nothing is loaded from YouTube before a click
+- The short film without sound is now under "Turn it"
+
 ## 1.0.2 - 2026-12-27
 
 New page nih.ar/nimory explains the whole homelab as a house, with a narrated film of four and a half minutes and a big picture; the homelab post is up to date.
