@@ -6,15 +6,18 @@
 
 Bengaluru, India
 
-Finacle techno-functional lead with more than 10 years in banking technology, across India, Africa and the Middle East. Works on retail loans from requirement to production: solution design, development, deployment, performance and support. Currently designs loan solutions for a leading bank in Thailand and guides a small team.
+Finacle techno-functional lead with more than 10 years in core banking, across India, Africa and the Middle East. Works on retail loans from requirement to production: solution design, development, deployment, performance and support. Currently designs loan solutions for a leading bank in Thailand and guides a small team.
 
 ## Skills
 
 - **Retail Assets:** Loan opening, payout, interest, instalments, overdue, NPA, provisioning, closure and their entries
-- **Finacle:** 10x and 11x, customisation, menus, APIs, batch jobs, EOD/BOD, reports, patch deployment
+- **Core banking:** Loans, CASA (current and savings accounts) and term deposits (TD)
+- **Finacle:** 10x and 11x, Finacle scripting (FinScript), customisation, menus, APIs, batch jobs, EOD/BOD, reports, patch deployment
 - **Islamic finance:** Working knowledge of murabaha, ijara, istisna and musharaka, and how they are booked
 - **Payments:** ISO 20022 pain.007 (payment reversal) and pain.009 (mandate initiation)
-- **Technical:** PL/SQL, SQL, Java, JavaScript, Python, shell scripting, JSON and XML APIs, XSD/WSDL, Linux/Unix
+- **Technical:** PL/SQL, SQL, Oracle, Java, JavaScript, Python, shell scripting, REST and SOAP web services, JSON and XML APIs, XSD/WSDL, Linux/Unix
+- **Delivery:** Requirement gathering, stakeholder management, system integration testing (SIT), user acceptance testing (UAT), Agile
+- **Support:** L2/L3 production support, root cause analysis (RCA)
 - **DevOps:** Deployment automation, environment management, monitoring, log analysis, performance tuning
 - **Tools:** JBoss, Nginx, Jasper Reports, Kibana, Grafana, Git, SVN, Jira, Excel automation with VBScript
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5 - 2027-01-02
+
+The resume at nih.ar/resume lists more skills, such as Finacle scripting, CASA and L2/L3 support, and its Markdown link now opens the file.
+
 ## 1.0.4 - 2027-01-02
 
 The resume at nih.ar/resume is rewritten, with current work, projects and all links, and new PDF and Markdown downloads.
