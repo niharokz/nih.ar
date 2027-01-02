@@ -39,6 +39,18 @@ updated: 2024-04-15   # pages take created/updated from git
 toc: true             # "On this page" box (off unless set)
 ```
 
+## Resume
+
+`/resume` is `content/note/resume.md`. `/resume/enbd` is `content/note/resume_enbd.md`, a version for one kind of job: `noindex`, linked nowhere.
+The downloads are made from these two pages. After a change of the text:
+
+```bash
+node tools/resume.mjs            # writes resource/resume.pdf, resource/resume.md and resource/resume/
+python tools/resume_check.py     # reads them back, for lost or stuck words
+```
+
+`.gitlab-ci.yml` copies `resume.html` to `resume/index.html`, because the folder `resume/` has the same name as the page.
+
 ## Deploy
 
 GitLab CI builds `main` with full git history and publishes to GitLab Pages, served on nih.ar through Cloudflare, then pings IndexNow.

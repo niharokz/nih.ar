@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.4 - 2027-01-02
+
+The resume at nih.ar/resume is rewritten, with current work, projects and all links, and new PDF and Markdown downloads.
+
+- The PDF has no empty page any more, and its text can be read by hiring systems
+- The downloads are made from the text of the page, so they always say the same
+
 ## 1.0.3 - 2026-12-31
 
 The Bezel page opens with the complete guide on YouTube, nine minutes long, with links straight to six of its chapters.

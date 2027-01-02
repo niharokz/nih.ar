@@ -1,81 +1,87 @@
-NIHAR SAMANTARAY
-================
+# Nihar Samantaray
 
-mail@nihars.com | www.nih.ar | www.linkedin.com/in/niharsamantaray
+**Finacle Techno-Functional Lead**
 
-**Finacle Techno-Functional Lead** with 10+ years of experience delivering banking solutions across multiple geographies. Strong expertise in retail loans, system design, DevOps practices, and performance optimization. Experienced in leading teams, building scalable solutions, and improving production stability.
+[nihar@nihars.com](mailto:nihar@nihars.com) · [nih.ar](https://nih.ar) · [linkedin.com/in/niharsamantaray](https://www.linkedin.com/in/niharsamantaray/) · [gitlab.com/niharokz](https://gitlab.com/niharokz) · [github.com/niharokz](https://github.com/niharokz) · [codeberg.org/niharokz](https://codeberg.org/niharokz) · [pypi.org/project/rynz](https://pypi.org/project/rynz/)
 
-> Retail Loans · EOD/BOD · API Development · Batch Processing · Menu Customization · Reports · Shell Scripting · PL/SQL · Git/SVN · Jira · Finacle · Excel (VBScript) · Monitoring (Kibana, Grafana)
+Bengaluru, India
 
----
+Finacle techno-functional lead with more than 10 years in banking technology, across India, Africa and the Middle East. Works on retail loans from requirement to production: solution design, development, deployment, performance and support. Currently designs loan solutions for a leading bank in Thailand and guides a small team.
 
-### Work Experience
-----------------
+## Skills
 
-**Technical Lead - Aziro Technologies** | Bhubaneswar, India | Aug 2024 - Present
+- **Retail Assets:** Loan opening, payout, interest, instalments, overdue, NPA, provisioning, closure and their entries
+- **Finacle:** 10x and 11x, customisation, menus, APIs, batch jobs, EOD/BOD, reports, patch deployment
+- **Islamic finance:** Working knowledge of murabaha, ijara, istisna and musharaka, and how they are booked
+- **Payments:** ISO 20022 pain.007 (payment reversal) and pain.009 (mandate initiation)
+- **Technical:** PL/SQL, SQL, Java, JavaScript, Python, shell scripting, JSON and XML APIs, XSD/WSDL, Linux/Unix
+- **DevOps:** Deployment automation, environment management, monitoring, log analysis, performance tuning
+- **Tools:** JBoss, Nginx, Jasper Reports, Kibana, Grafana, Git, SVN, Jira, Excel automation with VBScript
 
-- Leading development of loan modules and coordinating delivery across team members.
-- Managing team tasks, code reviews, and technical guidance.
-- Designing end-to-end solution flows based on business requirements.
-- Contributing to deployment processes and production stability.
-- Built dashboards using **Kibana and Grafana** for monitoring and issue tracking.
-- Worked on improving system performance, observability, and reliability.
+## Experience
 
----
+### Technical Lead, Aziro Technologies
 
-**Technology Analyst - EdgeVerve** (Infosys Product Subsidiary) | Dubai, UAE | Feb 2022 - Jul 2024
+*Client: a leading bank in Thailand · Bengaluru, India · Aug 2024 – Present*
 
-- Owned end-to-end lifecycle of retail loan implementations from requirement gathering to production support.
-- Translated business requirements into scalable and maintainable solutions.
-- Developed APIs, batch jobs, procedures, reports, and custom menus.
-- Worked on performance improvements and optimization of batch and database processes.
-- Delivered enhancements across loans, APIs, and reporting systems.
-- Supported post-go-live activities and handled production issues.
+- Lead solution design for loans inside a messaging app, from account opening to closure, over JSON APIs.
+- Design and validate each new change and integration, from business requirement to implementation.
+- Lead the development of loan modules and coordinate delivery across the team.
+- Guide a small team: task planning, code reviews and technical direction.
+- Built Kibana and Grafana dashboards that make production issues easier to find.
+- Work on deployments, performance and stability in production.
 
----
+### Technology Analyst, EdgeVerve (Infosys product subsidiary)
 
-**Senior Systems Engineer - EdgeVerve** | Windhoek, Namibia | Feb 2019 - Feb 2022 
+*Client: Emirates NBD · Dubai, UAE · Feb 2022 – Jul 2024*
 
-- Contributed to development and implementation of a payment system, including migration to PAIN-based processing.
-- Developed Finacle modules, APIs, and Jasper reports.
-- Improved system performance and throughput through SQL and script optimization.
-- Built automation utilities using Shell, SQL, and VBScript.
-- Automated log tracing and XML extraction for faster issue analysis.
+- Worked on the Retail Assets implementation in Finacle from scratch, as one of the go-to members for queries.
+- Took part in every change, from requirement and approval to deployment, go-live, migration and support.
+- Deployed more than 1,000 patches from the bank side, for Retail Assets and related modules.
+- Developed APIs, batch jobs, PL/SQL procedures, reports and custom menus for loans and statements.
+- Improved the performance of batch and database operations, and resolved production issues after go-live.
 
----
+### Senior Systems Engineer, EdgeVerve
 
-**Systems Engineer - EdgeVerve** | Bangalore, India | Dec 2016 - Jan 2019
+*Client: Standard Bank Namibia · Windhoek, Namibia · Feb 2019 – Feb 2022*
 
-- Developed Finacle frontend menus and reporting interfaces using Java and JavaScript.
-- Worked extensively on reports and PL/SQL-based solutions.
-- Handled infrastructure setup, debugging, patch creation, and server configuration (JBoss, WAS).
-- Built command-line tools for automation (user management, service restart, patch deployment).
+- Core member for development and deployment of the PSD-7 payments project (pain.007 and pain.009).
+- Supported user acceptance testing on site through to production, then a year of post-production support.
+- Developed Finacle modules, APIs and Jasper reports, and standardised API validation across systems.
+- Raised system throughput through query optimisation and performance tuning.
+- Built automation tools in shell, SQL and VBScript that reduced manual work, such as log tracing and XML extraction.
 
----
+### Systems Engineer, EdgeVerve
 
-**Systems Engineer - Infosys** | Mysore, India | Jun 2016 - Nov 2016
+*Bengaluru, India · Nov 2016 – Jan 2019*
 
-- Trained in OOP, data structures, and UX fundamentals.
-- Developed a prototype eCommerce application.
+- Developed Finacle menus, reports and APIs with Java, JavaScript and PL/SQL.
+- Built command-line tools for user management, patch deployment and service control.
+- Automated log tracing and debugging.
+- Supported infrastructure setup, patching and application server configuration.
 
----
+### Systems Engineer, Infosys
 
-### Technical & Functional Skills
-----------------
+*Mysuru, India · Jun 2016 – Nov 2016*
 
-- Strong experience in PL/SQL programming, procedures, and query optimization.
-- Hands-on with Finacle customization, APIs, menus, and batch processing.
-- Experience in DevOps practices including deployments and monitoring.
-- Proficient in Linux systems, debugging, and troubleshooting.
-- Automation scripting and internal tool development.
-- Functional knowledge of loans and payment systems (ACH/PAIN).
+- Trained in Python, SQL, Java, Angular and microservices, and built a prototype e-commerce application.
 
----
+## Projects
 
-### Education & Projects
-----------------
+- **[The Loan Book](https://loan.nihars.com):** The whole life of a loan, and Islamic finance, explained in films with every entry, plus a playground
+- **[Nimory](https://home.nihars.com):** Self-hosted home server that runs the apps below ([how it works](https://nih.ar/nimory))
+- **[Natlas](https://data.nihars.com):** Personal data atlas for inventory, events and health, from plain files ([source](https://gitlab.com/niharokz/natlas))
+- **[MnemoTXT](https://notes.nihars.com):** Notes app with the same plain files on every device ([source](https://gitlab.com/niharokz/mnemostxt))
+- **[Bezel](https://nih.ar/bezel):** Dashboard of the home server on one dial ([source](https://gitlab.com/niharokz/bezel))
+- **[Kronos](https://gitlab.com/niharokz/kronos):** Scheduler for the daily jobs of the home server
+- **[Omnimo](https://gitlab.com/niharokz/omnimo):** Telegram bot that answers private questions with a local AI model
+- **[Arthik](https://arthik.nihars.com):** Double-entry personal finance, as a public demo
+- **[Rynz](https://pypi.org/project/rynz/):** Static site generator in Python, the one behind nih.ar
+- **[NSS](https://gitlab.com/niharokz/nss):** CSS framework for plain HTML, without classes
+- **Currency CLI:** Python command-line tool that reads currency feeds and charts the trends
 
-- **B.Tech in Computer Science Engineering (2012–2016)** — BPUT  
+More on the [projects page](https://nih.ar/projects).
 
-**Projects**
-- Python-based CLI application to consume currency feeds and visualize trends.
+## Education
+
+- **B.Tech, Computer Science and Engineering:** GITA, Bhubaneswar (BPUT), 2012 – 2016
